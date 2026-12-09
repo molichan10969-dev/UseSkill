@@ -12,7 +12,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | cyber_security | 2 file | 12K |
 | data-analytics | 2 file | 12K |
 | data-pipeline-builder | 9 file | 68K |
-| day-trading-us | 2 file | 24K |
+| day-trading-us | 3 file | 28K |
 | deep-research | 6 file | 32K |
 | deploy-to-vercel | 3 file | 20K |
 | diagnosing-bugs | 4 file | 24K |
@@ -21,12 +21,15 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | graphify | 11 file | 96K |
 | grill-me | 4 file | 16K |
 | grill-with-docs | 4 file | 16K |
+| humanizer | 4 file | 48K |
 | implement | 4 file | 16K |
 | improve-codebase-architecture | 5 file | 28K |
 | itsm-itil-standards | 4 file | 80K |
+| karpathy-guidelines | 4 file | 28K |
 | logo-design | 1465 file | 14M |
 | long-term-investing | 2 file | 20K |
 | long_browser_form_entry | 3 file | 8.0K |
+| mcp-builder | 9 file | 164K |
 | open-map-stack | 26 file | 484K |
 | prd | 3 file | 16K |
 | prototype | 6 file | 32K |
@@ -37,10 +40,12 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | to-tickets | 4 file | 20K |
 | token-saver | 2 file | 12K |
 | triage | 6 file | 36K |
+| ui-ux-pro-max | 46 file | 3.2M |
+| unslop | 11 file | 124K |
 | vercel-composition-patterns | 15 file | 84K |
 | vercel-react-best-practices | 77 file | 424K |
 | web-design-guidelines | 4 file | 20K |
 
-Total: 35 skill, 2.075 file termasuk README ini. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
+Total: 40 skill, 2150 file termasuk README ini. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
 
 Catatan lisensi: beberapa skill diadaptasi dari repo publik GitHub. File LICENSE dan catatan sumber (SOURCES.md) di masing-masing folder tetap disertakan.

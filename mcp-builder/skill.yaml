@@ -1,0 +1,5 @@
+name: "mcp-builder"
+title: "MCP Builder (Membangun MCP Server)"
+description: "Dipakai saat pengguna meminta merancang atau membangun MCP server BARU, membungkus API atau layanan (termasuk API internal OPD dan Satu Data) menjadi tools MCP, atau mengevaluasi MCP server yang sudah dibuat. Pengecualian PENTING: skill ini untuk MEMBANGUN server, bukan menyambungkan. Menghubungkan MCP server atau API yang SUDAH ADA ke Muse (contoh Perplexity, Firecrawl) adalah urusan skill bawaan custom_connector_setup. Fase evaluasinya dikerjakan manual karena script evaluation.py dan connections.py tidak terpasang: susun 10 pertanyaan evaluasi sesuai reference/evaluation.md dan verifikasi dengan tools dan subagent dalam format XML yang sama."
+category: "Development"
+include_in_prompt: false

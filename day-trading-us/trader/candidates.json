@@ -1,0 +1,10 @@
+{
+  "scan_date": "2026-12-09",
+  "scan_time_wib": "15:52 WIB",
+  "source": "Yahoo Finance chart data, dibaca 2026-12-09 sore WIB",
+  "idx_status": "IDX sudah tutup 15:30 WIB; data sesi hari ini lengkap, bukan live",
+  "idx_passing_candidates": [],
+  "idx_notes": "Tidak ada saham IDX likuid yang lolos kriteria scanner (gap up >=3% dan volume >=2x rata-rata 20 hari). IHSG -1,78% ke 5.257, hampir semua likuid merah. PANI volume 2,0x tapi jatuh -6,80% (RSI 20, -19,7% vs SMA20) = jatuh bebas, bukan momentum. EXCL +1,90% dan AMMN +0,81% satu-satunya hijau berarti, tapi RSI 75 dan 73 = overbought.",
+  "crypto_notes": "Semua koin utama tren turun 1 bulan -15% s/d -23%, RSI oversold 24-36, hari ini memantul +0,3% s/d +2,4% (BTC +2,44% ke $48.452). Pantulan oversold menjelang pengumuman Fed Kamis 02:00 WIB = risiko biner tinggi.",
+  "conclusion": "Tidak ada kandidat yang lolos hari ini. Scanner adalah daftar pantauan, bukan sinyal trade."
+}

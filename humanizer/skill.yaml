@@ -1,0 +1,5 @@
+name: "humanizer"
+title: "Humanizer (Menghaluskan Tulisan AI)"
+description: "Dipakai saat pengguna meminta membuat teks terdengar ditulis manusia, menghaluskan draf AI, atau merevisi tulisannya (chat, laporan, notulen, copy produk, unggahan) dengan mempertahankan semua fakta dan klaim aslinya: menghilangkan pola tulisan AI (pemanasan sebelum poin, penutup dramatis, triad paksa, inflasi makna, kata template khas AI, sisa percakapan chatbot) dengan logika pola yang sama untuk teks Indonesia dan Inggris. Untuk dokumen dinas, register resmi dipertahankan penuh, yang dihilangkan hanya pola AI nya. Pengecualian: tujuan skill ini keterbacaan untuk pembaca manusia, BUKAN mengakali detektor AI. token-saver lebih tinggi kedudukannya untuk aturan gaya output, termasuk larangan em dash di semua hasil."
+category: "Writing"
+include_in_prompt: false

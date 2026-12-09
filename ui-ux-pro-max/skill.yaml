@@ -1,0 +1,5 @@
+name: "ui-ux-pro-max"
+title: "UI/UX Pro Max (Design System, Versi Data Saja)"
+description: "Dipakai saat pengguna meminta dibuatkan design system untuk produk atau aplikasi BARU (pola, gaya, palet warna, tipografi, efek, anti-pattern, checklist akhir), atau meminta rekomendasi gaya UI berdasarkan jenis produk. Versi DATA SAJA: script pencarian BM25 dan generator asal TIDAK terpasang, pencarian dilakukan Muse langsung dengan membaca dan menggrep file CSV di references/data mengikuti urutan penalaran aslinya, dan peringkat relevansi manual bisa berbeda dari BM25. Pengecualian: merombak UI yang sudah ada tetap unslop, review kepatuhan aksesibilitas dan UX tetap web-design-guidelines, logo tetap logo-design, diagram tetap diagram-design, kebutuhan produk tetap prd lebih dulu."
+category: "Design"
+include_in_prompt: false
