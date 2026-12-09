@@ -1,0 +1,5 @@
+name: "open-map-stack"
+title: "Open Map Stack (GIS Spasial)"
+description: "Perencanaan dan pelaksanaan pekerjaan GIS/spasial multi-tahap dengan stack terbuka: discovery STAC, format GeoParquet/COG/PMTiles/GeoJSON, komputasi DuckDB/PostGIS/GeoPandas, penyajian QGIS/MapLibre, dan proyek yang reproducible (project.yaml, pipeline, validasi, provenance). Wilayah kerja default Jawa Barat (ruas jalan dan jembatan), CRS simpan WGS84 EPSG:4326 dan hitungan metrik UTM 48S EPSG:32748. Hanya file teks skill yang terpasang; CLI/package openmapstack tidak ikut terpasang."
+category: "Data & GIS"
+include_in_prompt: false

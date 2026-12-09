@@ -1,0 +1,5 @@
+name: "deep-research"
+title: "Deep Research"
+description: "Riset ala Perplexity langsung dari chat biasa, kombinasi GPT Researcher (pipeline planner-executor-publisher dan tipe laporan) dan skill Perplexity (routing mode cari/tanya/riset, parameter hemat konteks, tier model Sonar, dan disiplin verifikasi sitasi), diadaptasi ke Muse tanpa API key: pertanyaan dipecah jadi sub-pertanyaan, ditelusuri paralel oleh subagent, diverifikasi ke sumber primer, dan dijawab dengan sitasi serta daftar sumber."
+category: "Research"
+include_in_prompt: true

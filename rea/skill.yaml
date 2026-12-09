@@ -1,0 +1,5 @@
+name: "rea"
+title: "REA — Reverse Engineer Anything"
+description: "Reverse engineer aplikasi, binary, dan website dari artefak yang dikirimkan dengan bukti terverifikasi, diadaptasi dari skill REA morluto/rea untuk Muse."
+category: "Work and knowledge"
+include_in_prompt: true

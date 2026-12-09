@@ -1,0 +1,5 @@
+name: "data-pipeline-builder"
+title: "Data Pipeline Builder (ETL/ELT)"
+description: "Merancang dan membangun pipeline ETL/ELT: dari sumber data (file CSV/Excel/JSON OPD, API antar-aplikasi pemerintah, PostgreSQL/PostGIS) ke tujuan (database OPD, gudang data, file siap analisis), lengkap dengan validasi di setiap tahap, watermark incremental load, dead-letter, penanganan perubahan skema, dan output data-pipeline-spec.md + file implementasi Python/SQL. Angka tidak boleh dikarang; kredensial tidak pernah lewat chat."
+category: "Data & GIS"
+include_in_prompt: false

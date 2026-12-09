@@ -1,0 +1,5 @@
+name: "day-trading-us"
+title: "Day Trading US dan IDX"
+description: "Riset day trading saham US dan IDX dengan scanner, berita, entry, exit, Time Machine, sizing, dan cek risiko, hanya untuk riset dan paper trading."
+category: "Finance"
+include_in_prompt: true

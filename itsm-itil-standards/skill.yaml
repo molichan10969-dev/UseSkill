@@ -1,0 +1,5 @@
+name: "itsm-itil-standards"
+title: "ITSM / ITIL Standards"
+description: "Standar manajemen layanan TI (ITSM) berbasis ITIL 4, ISO/IEC 20000, dan FitSM untuk layanan TI internal OPD: entri katalog layanan, pemisahan tiket request/incident/problem/change, standard change pra-setuju vs CAB, SLA/OLA internal (target respon/penyelesaian dan eskalasi ke pimpinan, bukan denda komersial), matriks eskalasi L1/L2/L3, formulir RFC, CMDB, dan known error — semua template output berbahasa Indonesia, dengan GLPI dan iTop sebagai pilihan tool utama."
+category: "IT Service Management"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "graphify"
+title: "Graphify"
+description: "Mengubah codebase, dokumen, skema SQL, config, dan PDF di workspace menjadi knowledge graph yang persisten (graph.json dan GRAPH_REPORT.md) dengan node, edge bertanda EXTRACTED/INFERRED, komunitas, dan god node, supaya pertanyaan tentang arsitektur dan hubungan antarfile dijawab dari graph dan hemat token karena tidak perlu membaca ulang file mentah setiap sesi."
+category: "Development"
+include_in_prompt: true

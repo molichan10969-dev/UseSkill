@@ -1,0 +1,5 @@
+name: "cyber_security"
+title: "Cyber Security"
+description: "Audit keamanan defensif website dan server, melaporkan kerentanan beserta tingkat risiko dan prioritas perbaikannya."
+category: "Work and knowledge"
+include_in_prompt: true

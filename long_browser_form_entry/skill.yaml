@@ -1,0 +1,23 @@
+name: long_browser_form_entry
+title: Long Browser Form Entry
+description: Enter many similar items into web forms through the browser in counted batches with checkpoints and visible progress.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - runtime-child:54d43f6a-755c-511c-8ed8-2818ecf3375d
+  - runtime-child:caa81236-2bb5-5c1b-8d81-b245c5263d47
+  - runtime-child:c502bec0-d998-5d4c-9936-2102e57995ae
+  - runtime-child:a6795c8b-1ed1-5971-86d6-5c1f2e3df9fd
+  - 81bea96d-d57b-4d23-bd46-4a8931d38401
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install long browser form-entry work, repeated user prompts asking why the work is slow or not continuing fall, batches resume from the last saved item without re-entry, and the final saved count is verified against the source list
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-11-29 the exam entry into quiz 777157 finished with 45 questions verified, but the user pressed for speed or progress at least eight times in about thirty minutes and asked to save what was already done, while the assistant explained that mid-task nudges force the browser worker to re-read instructions and slow it down, and then restarted a batch from question 28. The same window shows two failed browser.browse calls, two failed login.advance calls and one interrupted subagent. No existing skill found by skill_search covers counted batches, checkpoint saves, progress reporting without restarting the worker, or the side-panel tab versus extension distinction, since form_design covers designing forms and transcribe_recordings covers audio chunks. This skill teaches that reusable method in general terms without naming the user or the site.
+  review_after: 2026-12-30T08:42:20.495977+00:00
+  reviewed_at: 2026-11-30T08:42:20.495977+00:00
+  run_id: sirun_f640e1a66cfd4bd68d0be9fb44dffb67

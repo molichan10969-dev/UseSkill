@@ -1,0 +1,5 @@
+name: "browser_quiz_helper"
+title: "Browser Quiz Helper"
+description: "Mengerjakan kuis dan ujian di browser Chrome untuk akun pelatihan milik pengguna sendiri (menjawab pre-test/post-test/evaluasi) dan memasukkan soal ujian ke sistem e-ujian sebagai guru/admin, dengan batch terhitung, checkpoint, dan verifikasi — tanpa pernah meminta password di chat."
+category: "Work and knowledge"
+include_in_prompt: false

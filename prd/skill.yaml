@@ -1,0 +1,5 @@
+name: "prd"
+title: "PRD"
+description: "Mengubah ide aplikasi jadi PRD dan task siap pakai untuk AI coding, seperti Ngoding Pake AI."
+category: "Work and knowledge"
+include_in_prompt: true

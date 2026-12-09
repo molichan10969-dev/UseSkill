@@ -1,0 +1,5 @@
+name: "token-saver"
+title: "Token Saver"
+description: "Disiplin hemat token untuk semua pekerjaan Muse, gabungan prinsip RTK, CodeGraph, Headroom, Caveman, dan Ponytail versi Muse tanpa hook dan tanpa proxy: cek graphify-out dulu sebelum baca file mentah, padatkan output tool dengan grep/head/ringkasan, jawab singkat tanpa basa-basi tanpa membuang fakta penting, buat perubahan kode sekecil mungkin, dan jaga konteks tetap ramping."
+category: "Productivity"
+include_in_prompt: true

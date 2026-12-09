@@ -1,0 +1,5 @@
+name: "data-analytics"
+title: "Data Analytics"
+description: "Analisis data dari file yang dikirim dengan audit kualitas, EDA, investigasi, dan visualisasi, semua angka dihitung dari file itu sendiri."
+category: "Work and knowledge"
+include_in_prompt: true

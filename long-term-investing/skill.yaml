@@ -1,0 +1,5 @@
+name: "long-term-investing"
+title: "Long-Term Investing"
+description: "Analisis saham jangka panjang IDX dan US dengan gabungan fundamental dan DCF, analisis teknikal, dan verifikasi angka, menghasilkan tabel keputusan BELI, TAHAN, JANGAN BELI, atau JUAL untuk riset saja."
+category: "Finance"
+include_in_prompt: true
