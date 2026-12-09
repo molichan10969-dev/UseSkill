@@ -1,0 +1,5 @@
+name: "diagram-design"
+title: "Diagram Design"
+description: "Membuat diagram editorial 54 tipe (flowchart, sequence, ER, arsitektur, Gantt, dan lain-lain) sebagai satu file HTML mandiri dengan SVG inline, tanpa JavaScript dan tanpa gambar eksternal, mengikuti warna/gaya brand pengguna."
+category: "Design"
+include_in_prompt: true
