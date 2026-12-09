@@ -5,23 +5,42 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 
 | Skill | File | Ukuran |
 |---|---|---|
+| ask-matt | 5 file | 36K |
 | browser_quiz_helper | 2 file | 8.0K |
+| code-review | 4 file | 20K |
+| codebase-design | 6 file | 28K |
 | cyber_security | 2 file | 12K |
 | data-analytics | 2 file | 12K |
 | data-pipeline-builder | 9 file | 68K |
 | day-trading-us | 2 file | 24K |
 | deep-research | 6 file | 32K |
+| deploy-to-vercel | 3 file | 20K |
+| diagnosing-bugs | 4 file | 24K |
 | diagram-design | 342 file | 6.6M |
+| domain-modeling | 6 file | 28K |
 | graphify | 11 file | 96K |
+| grill-me | 4 file | 16K |
+| grill-with-docs | 4 file | 16K |
+| implement | 4 file | 16K |
+| improve-codebase-architecture | 5 file | 28K |
 | itsm-itil-standards | 4 file | 80K |
 | logo-design | 1465 file | 14M |
 | long-term-investing | 2 file | 20K |
 | long_browser_form_entry | 3 file | 8.0K |
 | open-map-stack | 26 file | 484K |
 | prd | 3 file | 16K |
+| prototype | 6 file | 32K |
 | rea | 2 file | 16K |
+| security-audit | 18 file | 224K |
+| skill-creator | 10 file | 152K |
+| tdd | 6 file | 28K |
+| to-tickets | 4 file | 20K |
 | token-saver | 2 file | 12K |
+| triage | 6 file | 36K |
+| vercel-composition-patterns | 15 file | 84K |
+| vercel-react-best-practices | 77 file | 424K |
+| web-design-guidelines | 4 file | 20K |
 
-Total: 16 skill, 1.883 file, sekitar 21 MB. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
+Total: 35 skill, 2.075 file termasuk README ini. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
 
 Catatan lisensi: beberapa skill diadaptasi dari repo publik GitHub. File LICENSE dan catatan sumber (SOURCES.md) di masing-masing folder tetap disertakan.

@@ -1,0 +1,5 @@
+name: "to-tickets"
+title: "To Tickets"
+description: "Memecah rencana, spec, atau percakapan menjadi tiket tracer-bullet yang masing-masing menyatakan blocking edges-nya, disimpan sebagai satu file per tiket secara lokal atau diterbitkan ke tracker. Dipakai setelah spec jelas. Membuat PRD dari ide aplikasi adalah urusan prd, bukan skill ini."
+category: "Engineering"
+include_in_prompt: false

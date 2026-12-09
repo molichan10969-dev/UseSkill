@@ -1,0 +1,5 @@
+name: "improve-codebase-architecture"
+title: "Improve Codebase Architecture"
+description: "Mencari peluang pendalaman modul (deepening opportunities) di codebase, menyajikannya sebagai laporan HTML, lalu membahas pilihan pengguna. Dipakai SETELAH graphify menjawab pertanyaan arsitektur biasa, hanya untuk mencari peluang perbaikan modul dan membahasnya. Bukan untuk menjawab pertanyaan arsitektur biasa."
+category: "Engineering"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "tdd"
+title: "TDD"
+description: "Test-driven development: membangun fitur atau memperbaiki bug secara test-first dengan siklus red, green, refactor. Dipakai saat pengguna menyebut TDD, test-first, red-green-refactor, atau meminta integration test. Untuk bug sulit yang penyebabnya belum jelas, pakai diagnosing-bugs dulu."
+category: "Engineering"
+include_in_prompt: false

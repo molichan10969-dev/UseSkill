@@ -1,0 +1,5 @@
+name: "codebase-design"
+title: "Codebase Design"
+description: "Kosakata dan prinsip desain modul dalam (deep module): interface kecil, seam, adapter, leverage, locality, dan testability. Dipakai saat merancang atau memperbaiki interface sebuah modul, atau saat skill lain membutuhkan kosakata ini. Untuk pertanyaan arsitektur dan hubungan antar file biasa, pakai graphify lebih dulu."
+category: "Engineering"
+include_in_prompt: false

@@ -1,0 +1,9 @@
+# Sumber skill
+
+- Repo: mattpocock/skills - https://github.com/mattpocock/skills
+- Folder asal: `skills/engineering/prototype/`
+- Lisensi: MIT (Copyright (c) 2026 Matt Pocock) - file LICENSE repo disertakan di folder ini.
+- Diambil pada 2026-12-09. Yang disalin hanya file teks: SKILL.md, LOGIC.md, UI.md, dan LICENSE repo.
+- Yang dibuang: `agents/openai.yaml` (file konfigurasi platform lain).
+- Script: tidak ada script di folder skill ini. Tidak ada yang dijalankan.
+- Adaptasi Muse ada di bagian "Adaptasi Muse" pada SKILL.md.

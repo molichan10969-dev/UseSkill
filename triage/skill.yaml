@@ -1,0 +1,5 @@
+name: "triage"
+title: "Triage"
+description: "Triage issue dan PR eksternal yang masuk: kategorisasi, verifikasi, dan penulisan brief yang siap dikerjakan agent. Hanya untuk issue yang BUKAN buatan pengguna sendiri. Tiket hasil to-tickets sudah siap kerja dan tidak ditriage dengan skill ini."
+category: "Engineering"
+include_in_prompt: false

@@ -10,6 +10,8 @@
 
 - Agree what is out of scope, such as production disruption, load testing, login testing, or third party services linked from the site.
 
+- Untuk audit kode sumber di folder proyek, gunakan skill security-audit, bukan skill ini.
+
 ## Gather baseline information
 
 - Record the target, date and time of the audit, and the tools used, so the report can be repeated later.

@@ -1,0 +1,5 @@
+name: "web-design-guidelines"
+title: "Web Design Guidelines"
+description: "Dipakai saat mereview kode UI terhadap praktik terbaik antarmuka web: kepatuhan Web Interface Guidelines, aksesibilitas, fokus, dan UX. Bukan untuk diagram, itu diagram-design. Bukan untuk logo, itu logo-design."
+category: "Frontend"
+include_in_prompt: false

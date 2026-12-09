@@ -1,0 +1,5 @@
+name: "ask-matt"
+title: "Ask Matt (Router Skill)"
+description: "Router pemilihan skill. Dipakai saat pengguna bingung skill atau alur kerja apa yang cocok untuk situasinya, atau bertanya harus pakai skill yang mana. Merujuk hanya ke 12 skill mattpocock yang terpasang dan skill workspace lain yang relevan. Bukan untuk mengerjakan tugasnya langsung, tugas dikerjakan skill yang dipilih."
+category: "Engineering"
+include_in_prompt: false

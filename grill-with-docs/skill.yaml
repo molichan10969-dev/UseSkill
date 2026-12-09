@@ -1,0 +1,5 @@
+name: "grill-with-docs"
+title: "Grill With Docs"
+description: "Wawancara tanpa henti (relentless interview) untuk mempertajam rencana atau desain saat bekerja di dalam folder proyek, sambil membuat dan memperbarui GLOSSARY.md dan ADR selama wawancara berjalan. Kalau tidak ada folder proyek, pakai grill-me, bukan skill ini."
+category: "Engineering"
+include_in_prompt: false

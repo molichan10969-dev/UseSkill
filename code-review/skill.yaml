@@ -1,0 +1,5 @@
+name: "code-review"
+title: "Code Review"
+description: "Review perubahan kode sejak titik tetap (commit, branch, atau tag) dalam dua sumbu: kesesuaian dengan standar repo (Standards) dan kesesuaian dengan spec atau issue asal (Spec). Dipakai saat pengguna meminta review branch, PR, atau perubahan yang belum selesai. Bukan audit keamanan, itu security-audit untuk kode sumber dan cyber_security untuk target live."
+category: "Engineering"
+include_in_prompt: false

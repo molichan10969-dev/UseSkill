@@ -1,0 +1,5 @@
+name: "domain-modeling"
+title: "Domain Modeling"
+description: "Membangun dan mempertajam model domain proyek: istilah di GLOSSARY.md, kata yang ambigu atau tumpang tindih, dan pencatatan keputusan sebagai ADR. Dipakai saat pengguna membahas terminologi codebase atau meminta menulis ADR. Sekadar membaca glossary untuk kosakata bukan pemicu skill ini."
+category: "Engineering"
+include_in_prompt: false

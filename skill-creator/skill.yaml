@@ -1,0 +1,5 @@
+name: "skill-creator"
+title: "Skill Creator"
+description: "Dipakai saat pengguna meminta membuat skill baru, mengubah skill yang ada, atau mengevaluasi dan menguji skill (evals, benchmark, optimasi deskripsi pemicu). Bukan untuk connector atau MCP, itu urusan skill bawaan custom_connector_setup."
+category: "Meta"
+include_in_prompt: false

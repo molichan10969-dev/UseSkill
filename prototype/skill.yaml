@@ -1,0 +1,5 @@
+name: "prototype"
+title: "Prototype"
+description: "Membuat prototype sekali pakai (throwaway) untuk menjawab satu pertanyaan desain: apakah model state atau logika terasa benar, atau seperti apa UI yang cocok. Bukan kode produksi. Untuk membangun fitur sungguhan pakai implement."
+category: "Engineering"
+include_in_prompt: false

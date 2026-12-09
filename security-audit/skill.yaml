@@ -1,0 +1,5 @@
+name: "security-audit"
+title: "Security Audit (Kode Sumber)"
+description: "Audit keamanan KODE SUMBER di folder proyek atau repo, dengan laporan temuan terstruktur (confirmed, needs_validation, rejected) melalui 6 fase: reconnaissance, coverage-led hunting, candidate validation, structured output, independent verification, reporting. Pengecualian: untuk target berupa URL, website, atau server live TANPA kode sumber, pakai cyber_security, bukan skill ini. Untuk artefak binary pakai rea. Skill ini tidak mengetes layanan live dan tidak mengubah kode target."
+category: "Security"
+include_in_prompt: false

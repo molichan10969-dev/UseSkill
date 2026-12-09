@@ -1,0 +1,5 @@
+name: "vercel-react-best-practices"
+title: "Vercel React Best Practices"
+description: "Dipakai saat menulis, mereview, atau merefaktor kode React atau Next.js: performa, data fetching, ukuran bundle, rendering, dan pola async. Berisi 70 aturan dari Vercel Engineering yang tersimpan di rules/. Untuk pola komposisi komponen yang bisa dipakai ulang, pakai vercel-composition-patterns."
+category: "Frontend"
+include_in_prompt: false

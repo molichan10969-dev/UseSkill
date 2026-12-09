@@ -1,0 +1,5 @@
+name: "diagnosing-bugs"
+title: "Diagnosing Bugs"
+description: "Diagnosis bug sulit dan regresi performa: bug intermiten, error yang penyebabnya tidak jelas, atau performa yang menurun. Memakai loop diagnosis dengan feedback loop yang ketat sebelum menebak penyebab. Untuk membangun fitur baru pakai implement atau tdd, bukan skill ini."
+category: "Engineering"
+include_in_prompt: false

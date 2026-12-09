@@ -1,0 +1,5 @@
+name: "deploy-to-vercel"
+title: "Deploy to Vercel"
+description: "Dipakai saat mendeploy aplikasi atau website ke Vercel, membuat preview deployment, atau meminta link hasil deploy. Cara deploy utama lewat git push atau login browser. Token Vercel TIDAK PERNAH ditulis di chat, file .env, atau file skill; pakai jalur aman Muse."
+category: "Frontend"
+include_in_prompt: false

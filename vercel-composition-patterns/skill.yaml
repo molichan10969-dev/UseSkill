@@ -1,0 +1,5 @@
+name: "vercel-composition-patterns"
+title: "Vercel Composition Patterns"
+description: "Dipakai saat merancang komponen React yang bisa dipakai ulang: compound component, menghindari boolean prop yang menumpuk, explicit variants, dan API komponen yang fleksibel, termasuk perubahan API React 19. Untuk performa React atau Next.js, pakai vercel-react-best-practices."
+category: "Frontend"
+include_in_prompt: false
