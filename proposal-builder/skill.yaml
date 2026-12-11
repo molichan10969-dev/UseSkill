@@ -1,0 +1,5 @@
+name: "proposal-builder"
+title: "Proposal Builder (Penyusun Proposal Penawaran)"
+description: "Dipakai saat pengguna meminta disusunkan proposal penawaran jasa atau produk usaha sampingannya untuk klien tertentu: masalah klien dengan kata kata klien sendiri, solusi, ruang lingkup yang termasuk dan tidak termasuk, harga dalam Rupiah beserta dasar hitungannya, linimasa, dan satu langkah berikutnya yang jelas. Harga tidak pernah dikarang dan proposal adalah draf yang tidak dikirim atas nama pengguna. Pengecualian: PRD aplikasi tetap prd, dan spesifikasi teknis pengadaan pemerintah tetap wilayah contract-review dan dokumen dinas."
+category: "Small Business"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "data-validation"
+title: "Data Validation (Gerbang QA Analisis)"
+description: "Dipakai saat memeriksa hasil analisis sebelum dibagikan: metodologi, logika agregasi, penyebut dan pembilang, bias, dan kewajaran angka terhadap sumbernya, dengan penilaian akhir siap dibagikan, dibagikan dengan catatan, atau perlu revisi. Selaras dengan aturan keras data-analytics: tidak ada angka yang lolos tanpa bisa ditelusuri ke sumber data. Posisi: gerbang QA sebelum hasil analisis apa pun dibagikan. Pengecualian: penulisan SQL mandiri tetap sql-queries, perancangan pipeline ETL atau ELT tetap data-pipeline-builder, analisis file yang dikirim tetap data-analytics."
+category: "Data"
+include_in_prompt: false

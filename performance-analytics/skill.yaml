@@ -1,0 +1,5 @@
+name: "performance-analytics"
+title: "Performance Analytics (Laporan Kinerja Pemasaran)"
+description: "Dipakai saat pengguna meminta membaca dan melaporkan metrik pemasaran usaha sampingan atau produknya: laporan kampanye atau kanal, ringkasan mingguan, bulanan, atau triwulanan, dengan analisis tren, hal yang berhasil dan yang perlu diperbaiki, serta rekomendasi prioritas. Kanal utama WhatsApp, Instagram, TikTok, Google dan ulasan Google, serta Shopee dan Tokopedia; angka dalam Rupiah dari file atau angka yang diberikan pengguna, tidak dikarang. Pengecualian: analisis data mentah dari file tetap data-analytics dan gerbang QA-nya tetap data-validation."
+category: "Marketing"
+include_in_prompt: false

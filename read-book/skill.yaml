@@ -1,0 +1,5 @@
+name: "read-book"
+title: "Read Book (Membaca Buku)"
+description: "Dipakai saat pengguna meminta membaca buku, melanjutkan bacaan, membuat catatan buku, atau mendiskusikan buku, dalam Bahasa Indonesia maupun Inggris. Disiplin token keras: buku tidak pernah dimuat utuh, dibaca per bab atau per blok sekitar 30.000 karakter, satu langkah sesi satu bab, dan ringkasan selalu dibaca dari berkas catatan tersimpan di ~/workspace/books/. Sumber berurutan: URL domain publik lewat browser, file milik pengguna di Google Drive atau Docs, lalu file yang dikirim di chat. Empat mode: baca santai, catatan (bawaan), diskusi, dengarkan. Paper ilmiah tertentu dibaca lewat mode paper (references/paper-mode.md) dengan berkas kerja di ~/workspace/papers/. Hanya domain publik, lisensi terbuka, atau salinan milik pengguna sendiri. Pengecualian: dokumen kerja dan dinas tetap skill documents, riset topik umum tetap deep-research."
+category: "Reading"
+include_in_prompt: false

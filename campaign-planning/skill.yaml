@@ -1,0 +1,5 @@
+name: "campaign-planning"
+title: "Campaign Planning (Perencanaan Kampanye)"
+description: "Dipakai saat pengguna meminta merencanakan kampanye pemasaran, peluncuran produk, atau promosi multi kanal untuk usaha sampingan atau produknya: tujuan SMART, persona audiens, pesan inti, strategi kanal, linimasa bertahap, alokasi anggaran, dan KPI. Keluaran berbahasa Indonesia untuk pasar Indonesia, kanal utama WhatsApp, Instagram, TikTok, Google Maps dan ulasan Google, serta Shopee dan Tokopedia bila relevan, anggaran dalam Rupiah. Pengecualian: produksi kontennya memakai content-creation, perapihan gaya bahasa umum tetap humanizer, dan token-saver di atas keduanya untuk gaya keluaran."
+category: "Marketing"
+include_in_prompt: false

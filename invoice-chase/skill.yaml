@@ -1,0 +1,5 @@
+name: "invoice-chase"
+title: "Invoice Chase (Penagihan Invoice Usaha)"
+description: "Dipakai saat pengguna meminta menagih invoice usaha sampingannya yang jatuh tempo atau lewat jatuh tempo, atau meminta draf pesan pengingat pembayaran: urutan pengingat bertahap dari ramah sampai tegas, disesuaikan dengan nada dan riwayat pelanggan, kanal utama WhatsApp. Keluaran selalu draf yang menunggu persetujuan pengguna dan tidak pernah terkirim otomatis. Rincian invoice berasal dari pengguna atau file, tidak dikarang. Pengecualian: keuangan pribadi dan investasi tetap skill dan connector keuangan pribadi yang sudah ada."
+category: "Small Business"
+include_in_prompt: false

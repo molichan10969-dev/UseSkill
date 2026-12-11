@@ -1,0 +1,5 @@
+name: "webapp-testing"
+title: "Web App Testing (Pengujian Fungsional Aplikasi Web)"
+description: "Dipakai saat pengguna meminta menguji aplikasi web secara fungsional: memverifikasi fitur berjalan, men-debug perilaku UI, memeriksa hasil interaksi, menangkap bukti tampilan. Di Muse seluruh langkah Playwright dan script helper DIGANTI alur browser Muse: definisikan skenario uji dulu, jalankan per skenario, catat lulus atau gagal beserta buktinya, jangan menyatakan selesai sebelum semua skenario terverifikasi. Hanya untuk aplikasi milik pengguna sendiri atau yang pemiliknya meminta diuji, termasuk Parkir Bandung. Pengecualian: audit keamanan sistem berjalan tetap cyber_security, audit kode sumber tetap security-audit, pemodelan ancaman tahap desain security-threat-model, pengisian data massal lewat form browser tetap long_browser_form_entry."
+category: "Testing"
+include_in_prompt: false

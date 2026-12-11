@@ -1,0 +1,5 @@
+name: "security-threat-model"
+title: "Security Threat Model (Pemodelan Ancaman)"
+description: "Dipakai saat pengguna meminta pemodelan ancaman pada tahap desain untuk sebuah codebase atau layanan: memetakan komponen, aliran data, dan batas kepercayaan, menyusun ancaman beserta prioritas risiko berbasis bukti repo, dan menentukan jalur fokus review keamanan manual. Isi dibekukan apa adanya dari sumbernya karena repo openai/skills sudah dinyatakan usang oleh OpenAI. Hanya untuk codebase milik pengguna sendiri atau yang pemiliknya memberi izin. Pengecualian: audit keamanan sistem berjalan tetap cyber_security, audit kode sumber tetap security-audit, pengujian aplikasi web fungsional tetap webapp-testing."
+category: "Security"
+include_in_prompt: false

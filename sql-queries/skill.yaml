@@ -1,0 +1,5 @@
+name: "sql-queries"
+title: "SQL Queries (Penulisan SQL)"
+description: "Dipakai saat pengguna meminta dituliskan, di-debug, dioptimalkan, atau dijelaskan sebuah query SQL mandiri. Dialek utama PostgreSQL dan SQLite, konteks contoh data OPD dan file CSV atau Excel. Prinsip inti: read-only secara bawaan, selalu query berparameter, sadar dialek. Kredensial database tidak pernah ditulis di chat atau file, dan koneksi ke database produksi hanya dengan izin eksplisit. Pengecualian: perancangan pipeline ETL atau ELT ujung ke ujung tetap data-pipeline-builder, analisis file yang dikirim tetap data-analytics, dan sebelum hasil analisis dibagikan selalu lewatkan data-validation sebagai gerbang QA."
+category: "Data"
+include_in_prompt: false

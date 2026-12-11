@@ -1,0 +1,5 @@
+name: "contract-review"
+title: "Contract Review (Telaah Kontrak Pengadaan)"
+description: "Dipakai saat pengguna meminta menelaah kontrak atau dokumen pengadaan pemerintah Indonesia: KAK, spesifikasi teknis, draft kontrak atau SPK, dan dokumen vendor. Memeriksa ruang lingkup, nilai dan termin pembayaran, jangka waktu, hak dan kewajiban para pihak, sanksi dan denda, pemutusan, penyelesaian sengketa, dan perlindungan data, dengan klasifikasi temuan HIJAU, KUNING, MERAH dan usulan redaksi perbaikan untuk temuan kuning dan merah. Ini alat bantu telaah awal, bukan nasihat hukum; keputusan akhir tetap pada pejabat berwenang dan konsultan hukum instansi. Berdiri sendiri untuk telaah kontrak, tidak mengambil alih wilayah skill lain."
+category: "Legal"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "review-reputation"
+title: "Review Reputation (Ulasan dan Reputasi)"
+description: "Dipakai saat pengguna menanyakan ulasan, reputasi, peringkat bintang, atau tanggapan atas ulasan untuk usaha sampingan atau produknya: audit ulasan lintas platform dengan platform utama ulasan Google dan Google Maps serta Shopee dan Tokopedia, draf tanggapan untuk ulasan yang penting, dan pembacaan sinyal pelanggan akan pergi. Tanggapan selalu draf yang menunggu persetujuan pengguna dan tidak pernah dipasang otomatis; tidak membuat ulasan palsu. Pengecualian: keterlihatan dan perbaikan cantuman memakai seo-ai-visibility."
+category: "Small Business"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "doc-coauthoring"
+title: "Doc Co-Authoring (Penyusunan Dokumen Bertahap)"
+description: "Dipakai saat pengguna menyusun dokumen besar secara bertahap bersama Muse: proposal, spesifikasi teknis, dokumen keputusan, serta dokumen dinas dan dokumen teknis berbahasa Indonesia seperti nota dinas, laporan kegiatan, KAK, spesifikasi teknis, dan notulen resmi. Alur tiga tahapnya dipertahankan: pengumpulan konteks, penyempurnaan dan struktur per bagian, lalu uji pembaca dengan Muse baru tanpa konteks. Pengecualian: produksi dan pemformatan dokumen akhir tetap skill documents bawaan, dan PRD aplikasi tetap prd."
+category: "Writing"
+include_in_prompt: false

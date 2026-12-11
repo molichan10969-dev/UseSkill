@@ -1,0 +1,5 @@
+name: "compliance"
+title: "Compliance (Kepatuhan UU PDP)"
+description: "Dipakai saat pengguna meminta memeriksa kepatuhan sebuah rencana tindakan, fitur, atau inisiatif, terutama yang menyentuh data pribadi warga atau data instansi. Kerangka utama adalah UU Pelindungan Data Pribadi Indonesia (UU No. 27 Tahun 2022) untuk konteks instansi pemerintah: inventarisasi data pribadi yang diproses, dasar pemrosesan, hak subjek data, kewajiban pengendali dan prosesor, serta pemberitahuan kebocoran. Materi GDPR dan CCPA hanya referensi pembanding di references, bukan kerangka utama. Ini alat bantu pemeriksaan awal, bukan nasihat hukum. Berdiri sendiri untuk kepatuhan, tidak mengambil alih wilayah skill lain."
+category: "Legal"
+include_in_prompt: false

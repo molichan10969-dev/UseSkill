@@ -1,0 +1,5 @@
+name: "lead-finder"
+title: "Lead Finder (Pencari Prospek)"
+description: "Dipakai saat pengguna meminta dicarikan prospek atau calon pelanggan untuk usaha sampingan atau produknya: menyusun profil pelanggan ideal, mencari kandidat dari informasi publik lewat browser dan pencarian web, menilai mereka, dan mengembalikan daftar berperingkat beserta buktinya. Hanya sumber publik, tanpa scraping massal dan tanpa membeli data pribadi, menghormati UU PDP, dan hanya kontak bisnis yang dipublikasikan pemiliknya. Skill ini tidak menghubungi prospek. Pengecualian: penyusunan pesan untuk prospek memakai outreach-composer, riset pesaing tetap competitive-analysis."
+category: "Small Business"
+include_in_prompt: false

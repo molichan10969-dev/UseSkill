@@ -1,0 +1,5 @@
+name: "close-month"
+title: "Close Month (Tutup Bulan Usaha)"
+description: "Dipakai saat pengguna meminta menutup bulan usaha sampingannya: rekonsiliasi rekening, peninjauan invoice terkirim dan diterima, pemeriksaan pengeluaran, serta paket akhir bulan satu halaman berisi laba, posisi kas, piutang, dan utang usaha dalam Rupiah. Aturan keras: tidak ada angka yang dikarang, angka yang tidak terbaca dilaporkan sebagai tidak terbaca, dan keluaran adalah draf untuk ditinjau, bukan nasihat keuangan atau pajak. Pengecualian: keuangan pribadi dan investasi tetap skill dan connector keuangan pribadi yang sudah ada."
+category: "Small Business"
+include_in_prompt: false
