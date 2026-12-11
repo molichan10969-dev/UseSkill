@@ -1,0 +1,5 @@
+name: "civil-engineering-jalan"
+title: "Civil Engineering Jalan (Review DED, Gambar, Volume, RAB)"
+description: "Dipakai saat pengguna meminta perencanaan awal, review DED, gambar teknis, quantity takeoff volume, atau RAB pekerjaan jalan (pembangunan, preservasi, rehabilitasi, rekonstruksi) untuk konteks Dinas Bina Marga dan Penataan Ruang Provinsi Jawa Barat. Substansi geometrik, perkerasan menurut Manual Desain Perkerasan Jalan, drainase, tanah dan geosintetik, serta pemeliharaan menurut divisi Spesifikasi Umum Bina Marga; gambar 2D berdimensi SVG dalam HTML dan model 3D koridor parametrik berlabel skematik. Dimensi, volume, dan harga tidak pernah dikarang. Alat bantu review, hitung awal, dan gambar skematik, BUKAN pengganti konsultan perencana, insinyur berlisensi, atau persetujuan teknis pejabat berwenang. Pengecualian: pekerjaan jembatan memakai civil-engineering-jembatan, dokumen lelang memakai civil-engineering-lelang-pengadaan, GIS dan peta ruas memakai open-map-stack."
+category: "Civil Engineering"
+include_in_prompt: false

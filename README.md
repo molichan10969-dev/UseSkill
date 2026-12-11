@@ -9,6 +9,9 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | browser_quiz_helper | 2 file | 8.0K |
 | campaign-planning | 3 file | 16K |
 | cash-flow-snapshot | 6 file | 36K |
+| civil-engineering-jalan | 6 file | 28K |
+| civil-engineering-jembatan | 6 file | 28K |
+| civil-engineering-lelang-pengadaan | 7 file | 32K |
 | close-month | 3 file | 16K |
 | code-review | 4 file | 20K |
 | codebase-design | 6 file | 28K |
@@ -35,6 +38,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | improve-codebase-architecture | 5 file | 28K |
 | invoice-chase | 8 file | 36K |
 | itsm-itil-standards | 4 file | 80K |
+| kak-pengadaan-ti | 7 file | 44K |
 | karpathy-guidelines | 4 file | 28K |
 | lead-finder | 8 file | 36K |
 | logo-design | 1465 file | 14M |
@@ -43,6 +47,8 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | mcp-builder | 9 file | 164K |
 | open-map-stack | 26 file | 484K |
 | outreach-composer | 7 file | 32K |
+| penata-ruang | 9 file | 44K |
+| pengadaan-umum | 9 file | 60K |
 | performance-analytics | 3 file | 28K |
 | prd | 3 file | 16K |
 | proposal-builder | 8 file | 36K |
@@ -66,6 +72,6 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | web-design-guidelines | 4 file | 20K |
 | webapp-testing | 7 file | 40K |
 
-Total: 60 skill, 2255 file termasuk README ini. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
+Total: 66 skill, 2299 file termasuk README ini. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
 
 Catatan lisensi: beberapa skill diadaptasi dari repo publik GitHub. File LICENSE dan catatan sumber (SOURCES.md) di masing-masing folder tetap disertakan.

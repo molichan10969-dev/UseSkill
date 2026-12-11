@@ -1,0 +1,5 @@
+name: "pengadaan-umum"
+title: "Pengadaan Umum (Penyusun Dokumen Pengadaan)"
+description: "Dipakai saat pengguna meminta menyusun KAK (Kerangka Acuan Kerja), spesifikasi teknis, atau HPS (Harga Perkiraan Sendiri) untuk semua jenis pengadaan barang/jasa pemerintah Indonesia (barang, pekerjaan konstruksi, jasa lainnya, jasa konsultansi, dan swakelola, termasuk pengadaan TI sebagai bab khusus), dari sisi penyusun di OPD Pemerintah Provinsi Jawa Barat. Spesifikasi berbasis kinerja tanpa mengarah ke merek, harga HPS hanya dari sumber yang dinyatakan dan tidak pernah dikarang, metode pemilihan sesuai peraturan yang terverifikasi, dengan pagar integritas. Keluaran adalah draf alat bantu penyusunan, BUKAN nasihat hukum dan bukan pengganti keputusan PPK, pokja pemilihan, atau pejabat pengadaan. Pengecualian: penelaahan dokumen yang sudah ada tetap contract-review, perumusan kebutuhan aplikasi tetap prd."
+category: "Government Procurement"
+include_in_prompt: false

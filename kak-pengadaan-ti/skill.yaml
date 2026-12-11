@@ -1,0 +1,5 @@
+name: "kak-pengadaan-ti"
+title: "KAK Pengadaan TI (Penyusun Dokumen Pengadaan)"
+description: "Dipakai saat pengguna meminta menyusun KAK (Kerangka Acuan Kerja), spesifikasi teknis, atau HPS (Harga Perkiraan Sendiri) untuk pengadaan barang/jasa pemerintah Indonesia, terutama TI, dari sisi penyusun di OPD Pemerintah Provinsi Jawa Barat. Spesifikasi berbasis kinerja tanpa mengarah ke merek, harga HPS hanya dari sumber yang dinyatakan dan tidak pernah dikarang, dengan klausul TI (keamanan, UU PDP, kode sumber, interoperabilitas, SLA) dan pagar integritas. Keluaran adalah draf alat bantu penyusunan, BUKAN nasihat hukum dan bukan pengganti keputusan PPK, pokja pemilihan, atau pejabat pengadaan. Pengecualian: penelaahan dokumen yang sudah ada tetap contract-review, perumusan kebutuhan aplikasi tetap prd."
+category: "Government Procurement"
+include_in_prompt: false

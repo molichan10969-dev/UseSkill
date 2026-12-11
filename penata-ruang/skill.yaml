@@ -1,0 +1,5 @@
+name: "penata-ruang"
+title: "Penata Ruang (RTRW, RDTR, KKPR, Struktur dan Pola Ruang)"
+description: "Dipakai untuk semua urusan penataan ruang Indonesia dalam konteks Jawa Barat: membaca dan menganalisis RTRW dan RDTR, struktur dan pola ruang, kesesuaian kegiatan pemanfaatan ruang dan KKPR beserta kaitannya dengan perizinan berusaha berbasis risiko dan OSS, pengendalian pemanfaatan ruang dan sanksi administratif, serta peta tematik tata ruang. Satu skill dengan sub-bab di references/ yang dibaca sesuai keperluan. Luas, batas, dan status lahan tidak pernah dikarang dan setiap peta menyebut sumber serta sistem koordinatnya. Alat bantu analisis dan penyusunan draf, BUKAN pengganti perencana tata ruang berlisensi, forum penataan ruang, persetujuan substansi, atau mekanisme resmi termasuk KKPR. Pengecualian: pengolahan GIS dan pembuatan peta memakai open-map-stack, substansi teknis jalan dan jembatan memakai civil-engineering-jalan dan civil-engineering-jembatan, pengadaannya memakai civil-engineering-lelang-pengadaan dan pengadaan-umum."
+category: "Spatial Planning"
+include_in_prompt: false
