@@ -6,6 +6,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | Skill | File | Ukuran |
 |---|---|---|
 | ask-matt | 5 file | 36K |
+| awesome-design-md | 138 file | 4.2M |
 | browser_quiz_helper | 2 file | 8.0K |
 | campaign-planning | 3 file | 16K |
 | cash-flow-snapshot | 6 file | 36K |
@@ -62,6 +63,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | skill-creator | 10 file | 152K |
 | sql-queries | 3 file | 16K |
 | tdd | 6 file | 28K |
+| teach | 7 file | 36K |
 | to-tickets | 4 file | 20K |
 | token-saver | 2 file | 12K |
 | triage | 6 file | 36K |
@@ -72,6 +74,6 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | web-design-guidelines | 4 file | 20K |
 | webapp-testing | 7 file | 40K |
 
-Total: 66 skill, 2299 file termasuk README ini. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
+Total: 68 skill, 2444 file termasuk README ini. Semua file teks (UTF-8), tidak ada kredensial atau token di dalamnya.
 
 Catatan lisensi: beberapa skill diadaptasi dari repo publik GitHub. File LICENSE dan catatan sumber (SOURCES.md) di masing-masing folder tetap disertakan.

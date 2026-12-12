@@ -1,0 +1,5 @@
+name: "teach"
+title: "Teach (Belajar Topik Langkah demi Langkah)"
+description: "Dipakai saat pengguna meminta diajari atau ingin belajar suatu topik atau keterampilan secara terstruktur dalam beberapa sesi, misalnya 'ajari saya X', 'saya ingin belajar X dari nol', atau melanjutkan sesi belajar yang sudah berjalan. Sesi belajar stateful per topik: misi belajar, sumber tepercaya, catatan progres (learning records), pelajaran HTML singkat, dan referensi ringkas tersimpan sebagai file teks di ~/workspace/belajar/<slug-topik>/, penjelasan dalam Bahasa Indonesia. Pengecualian: membaca buku atau paper tertentu secara mendalam memakai read-book, riset topik untuk laporan atau jawaban bersitasi memakai deep-research, dan pertanyaan sekali jawab tidak membuka workspace belajar."
+category: "Learning"
+include_in_prompt: false

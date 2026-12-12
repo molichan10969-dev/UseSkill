@@ -12,7 +12,7 @@ Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej
 
 ## Adaptasi Muse
 
-Pemicu: dipakai saat menulis, mereview, atau merefaktor kode, untuk menghindari komplikasi berlebihan, perubahan yang melebar ke luar permintaan, asumsi yang tidak dinyatakan, dan pekerjaan tanpa kriteria keberhasilan yang bisa diverifikasi.
+Pemicu: selalu aktif (include_in_prompt: true sejak 11 Desember 2026 atas keputusan Moli, setelah membaca bab overdesign di buku Tentang Kecerdasan Buatan karya Budi Rahardjo). Disiplin batas ruang lingkupnya berlaku untuk semua pekerjaan, termasuk dokumen dan pembangunan artefak: jangan overdesign, jangan mengambil inisiatif di luar instruksi, kerjakan hanya yang diminta. Penerapan penuhnya tetap saat menulis, mereview, atau merefaktor kode, untuk menghindari komplikasi berlebihan, perubahan yang melebar ke luar permintaan, asumsi yang tidak dinyatakan, dan pekerjaan tanpa kriteria keberhasilan yang bisa diverifikasi.
 
 Kedudukan skill ini adalah LAPISAN DISIPLIN, bukan alur kerja. Dia tidak menggantikan skill lain: tdd tetap memimpin alur test-first, diagnosing-bugs memimpin perbaikan bug, code-review memimpin review diff, implement memimpin pembangunan fitur, dan graphify tetap lebih dulu untuk pertanyaan arsitektur codebase. Kalau ada perbedaan, langkahnya ikuti skill alur kerja, gaya dan batas perubahannya ikuti skill ini.
 

@@ -1,0 +1,5 @@
+name: "awesome-design-md"
+title: "Awesome DESIGN.md (Acuan Gaya Brand)"
+description: "Dipakai saat pengguna ingin UI, landing page, dashboard, atau aplikasi dibangun mengikuti gaya atau bahasa visual brand terkenal tertentu, misalnya 'gaya Linear', 'seperti Stripe', 'tampilan ala Notion', dari koleksi 134 file DESIGN.md (token warna, tipografi, jarak, komponen, do's and don'ts) di references/brands/. Hanya file brand yang diminta yang dibaca. Acuan bahasa visual saja, bukan izin memakai logo atau merek brand tersebut. Pengecualian: menghasilkan sistem desain baru tanpa brand acuan memakai ui-ux-pro-max, memperbaiki UI generik yang sudah ada memakai unslop, meninjau kepatuhan aksesibilitas dan UX memakai web-design-guidelines, logo memakai logo-design, diagram memakai diagram-design."
+category: "Design"
+include_in_prompt: false

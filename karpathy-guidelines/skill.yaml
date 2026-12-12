@@ -1,5 +1,5 @@
 name: "karpathy-guidelines"
 title: "Karpathy Guidelines (Disiplin Menulis Kode)"
-description: "Lapisan disiplin perilaku saat menulis, mereview, atau merefaktor kode: menghindari komplikasi berlebihan, perubahan yang melebar ke luar permintaan, asumsi yang tidak dinyatakan, dan pekerjaan tanpa kriteria keberhasilan yang bisa diverifikasi. Pengecualian: skill ini BUKAN alur kerja dan tidak menggantikan skill lain. tdd tetap memimpin alur test-first, diagnosing-bugs memimpin perbaikan bug, code-review memimpin review diff, implement memimpin pembangunan fitur, dan graphify tetap lebih dulu untuk pertanyaan arsitektur codebase. Kalau ada perbedaan, langkahnya ikuti skill alur kerja, gaya dan batas perubahannya ikuti skill ini."
+description: "Lapisan disiplin perilaku yang selalu aktif untuk semua pekerjaan, terutama saat menulis, mereview, atau merefaktor kode: menghindari overdesign, komplikasi berlebihan, perubahan dan inisiatif yang melebar ke luar permintaan, asumsi yang tidak dinyatakan, dan pekerjaan tanpa kriteria keberhasilan yang bisa diverifikasi. Pengecualian: skill ini BUKAN alur kerja dan tidak menggantikan skill lain. tdd tetap memimpin alur test-first, diagnosing-bugs memimpin perbaikan bug, code-review memimpin review diff, implement memimpin pembangunan fitur, dan graphify tetap lebih dulu untuk pertanyaan arsitektur codebase. Kalau ada perbedaan, langkahnya ikuti skill alur kerja, gaya dan batas perubahannya ikuti skill ini."
 category: "Coding"
-include_in_prompt: false
+include_in_prompt: true
