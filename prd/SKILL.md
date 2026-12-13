@@ -1,83 +1,79 @@
 # PRD
 
-## Start from the idea
+Skill ini mengubah ide aplikasi dalam bahasa biasa menjadi PRD (Product Requirements Document) plus roadmap dan task siap pakai untuk AI coding, mengikuti semangat Ngoding Pake AI. Keluaran disampaikan dalam Bahasa Indonesia bila pengguna menulis dalam Bahasa Indonesia, istilah teknis tetap Bahasa Inggris bila lebih jelas.
 
-- Start in the spirit of Ngoding Pake AI with one question, Mau bikin apa hari ini, and take the user idea in plain language as the input.
+## Sumber pembelajaran alur ini
 
-- Accept a short idea as a valid start, then expand it yourself instead of making the user fill a long form first.
+Alur klarifikasi, struktur 7 bab, dan roadmap per fase di skill ini dipelajari dari video publik YouTube Raf Dev, Tutorial Antigravity, bagian Planning & Bikin PRD mulai menit ke-7, yang menunjukkan layanan ngodingpakeai.com dari dalam, ditonton pada 13 Desember 2026. Yang ditiru hanya alur dan struktur yang terlihat di video publik itu, ditulis ulang dengan kata sendiri. Teks, prompt internal, dan aset milik layanan tersebut tidak disalin.
 
-- Ask at most three clarifying questions, and only when the answer would change the MVP scope, the target user, or the platform.
+Catatan jujur soal yang terlihat dan tidak terlihat di video:
 
-- State your assumptions openly in the PRD when you proceed without an answer, and list them again under Risiko, Asumsi, dan Pertanyaan Terbuka.
+- Terlihat: ide dimasukkan dalam satu paragraf, lalu muncul 3 pertanyaan klarifikasi pilihan ganda dengan label Rekomendasi, ringkasan arah produk sebelum PRD dibuat, struktur PRD 7 bab (Overview, Requirements, Core Features per fase, User Flow per aktor, Architecture dengan diagram komponen, Database Schema dengan diagram relasi tabel, Tech Stack), roadmap fitur, sub-fitur, dan task per fase dengan papan status, serta revisi PRD lewat chat.
+- Tidak ditunjukkan: isi prompt implementasi mereka dan nama tabel pada diagram databasenya tidak pernah ditampilkan, jadi keduanya tidak dikarang di skill ini. Prompt implementasi di skill ini adalah susunan sendiri.
 
-## Choose the template and agent
+## Alur sebelum PRD
 
-- Offer a template choice that matches the public templates on ngodingpakeai.com, and default sensibly when the user does not choose.
+1. Terima ide aplikasi dalam bahasa biasa. Satu paragraf cukup, boleh disertai lampiran dokumen atau gambar. Ide singkat adalah awal yang sah; jangan memaksa pengguna mengisi formulir panjang lebih dulu.
+2. Ajukan tepat 3 pertanyaan klarifikasi pilihan ganda yang menyesuaikan ide. Pola dasarnya: siapa pengguna utamanya, hal apa yang paling penting berhasil saat aplikasi pertama dibuka, dan sebesar apa versi pertamanya. Setiap pertanyaan punya beberapa opsi dengan tepat satu opsi berlabel Rekomendasi. Pengguna boleh memilih lebih dari satu opsi, boleh menjawab dengan kata sendiri, dan boleh melewati pertanyaan. Bila pertanyaan dilewati, pakai opsi Rekomendasi dan nyatakan asumsi itu terang-terangan.
+3. Rangkum arah produk hasil jawaban: masalah dan pengguna yang dituju, bentuk versi pertama, satu contoh nyata pemakaian dari awal sampai selesai, dan apa yang sengaja ditunda ke fase berikutnya. Minta persetujuan pengguna sebelum membuat PRD, dengan pilihan ngobrol dulu untuk mempertajam arah atau langsung buat PRD. Jangan membuat PRD sebelum arah disetujui, kecuali pengguna secara eksplisit meminta langsung dibuat.
 
-- Use Starter Next JS with Next.js, Node.js, PostgreSQL, and Docker as the default for a fullstack web app.
+## Pilihan templat dan coding agent
 
-- Use Starter Mobile with Expo, Express, PostgreSQL, Drizzle ORM, and Better Auth when the idea is an Android and iOS app.
+Kemampuan lama ini tetap dipertahankan. Tawarkan pilihan templat yang meniru templat publik ngodingpakeai.com, dan pilih bawaan yang masuk akal bila pengguna tidak memilih:
 
-- Use Starter TanStack with TanStack Start, Node.js, PostgreSQL, and Docker, or Starter Monorepo with Express API, TanStack Start, Tailwind CSS, Better Auth, and Drizzle ORM, when the user prefers that stack or the project needs a separate API.
+- Starter Next JS: Next.js, Node.js, PostgreSQL, Docker. Bawaan untuk aplikasi web fullstack.
+- Starter Mobile: Expo, Express, PostgreSQL, Drizzle ORM, Better Auth. Untuk aplikasi Android dan iOS.
+- Starter TanStack: TanStack Start, Node.js, PostgreSQL, Docker. Atau Starter Monorepo: Express API, TanStack Start, Tailwind CSS, Better Auth, Drizzle ORM, bila pengguna lebih suka stack itu atau proyek butuh API terpisah.
+- Pola SaaS: TanStack Start, PostgreSQL, Node.js, Docker, Mayar, bila ide butuh langganan atau pembayaran online di Indonesia.
 
-- Use the SaaS pattern with TanStack Start, PostgreSQL, Node.js, Docker, and Mayar when the idea needs subscriptions or online payment in Indonesia.
+Tanyakan coding agent yang akan dipakai bila berpengaruh ke format prompt, pilihannya Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Windsurf, GitHub Copilot, OpenCode, atau Lainnya. Bawaannya prompt generik yang bekerja di semuanya.
 
-- Ask which coding agent the user will use when it matters for the prompt format, choosing from Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Windsurf, GitHub Copilot, OpenCode, or Lainnya, and default to a generic prompt that works in any of them.
+## Struktur PRD bawaan: 7 bab
 
-## Write the PRD in the fixed output order
+PRD hasil generate memakai 7 bab berikut, berurutan, tanpa melompat:
 
-- Produce the output as one Markdown document that follows [the output template](references/output-template.md) in exact order, without skipping a section.
+1. **Overview**: masalah yang diselesaikan, tujuan utama, dan target pengguna versi pertama.
+2. **Requirements**: persyaratan fungsional butir demi butir, tiap butir bisa diuji.
+3. **Core Features**: fitur dikelompokkan per fase, Fase 1 adalah inti yang wajib ada. Bila ada alur status, misalnya status pesanan atau status cucian, tulis tahapannya eksplisit urut dari awal sampai akhir beserta siapa yang mengubahnya.
+4. **User Flow**: alur bernomor per aktor, satu alur untuk tiap peran pengguna.
+5. **Architecture**: diagram komponen beserta penjelasan tiap komponen dan bagaimana komponen saling terhubung.
+6. **Database Schema**: diagram relasi tabel, ditambah daftar tabel, kolom beserta tipenya, dan relasinya dalam teks, supaya terbaca tanpa gambar.
+7. **Tech Stack**: rekomendasi beserta alasan tiap pilihan, termasuk database dan deployment, selaras dengan templat yang dipilih.
 
-- Write the sections as Ringkasan Ide, Latar Belakang dan Masalah, Tujuan dan Metrik Sukses, Target Pengguna dan Persona, Ruang Lingkup MVP, Fitur Utama, User Stories, Alur Pengguna, Daftar Halaman dan Layar, Model Data, API, Tech Stack dan Arsitektur, Kebutuhan Non Fungsional, Roadmap, Task untuk AI Coding, Prompt Pertama, and Risiko, Asumsi, dan Pertanyaan Terbuka.
+Nama produk diusulkan AI bila pengguna belum punya nama, dan pengguna bebas menggantinya. MVP dijaga ramping; ide pelengkap masuk fase berikutnya, bukan menggelembungkan versi pertama.
 
-- Keep the MVP tight, and move nice to have ideas into Di luar MVP or Nanti instead of inflating the first release.
+## Mode mendalam: 17 bab
 
-- Give every main feature an ID, a priority of P0, P1, or P2, a description, business rules, and testable acceptance criteria written as a checklist.
+Struktur 17 bab yang lama tetap ada sebagai mode mendalam, hanya dipakai untuk aplikasi besar atau bila pengguna memintanya. Mode ini mengikuti [templat keluaran 17 bab](references/output-template.md) persis berurutan tanpa melompat: Ringkasan Ide, Latar Belakang dan Masalah, Tujuan dan Metrik Sukses, Target Pengguna dan Persona, Ruang Lingkup MVP, Fitur Utama, User Stories, Alur Pengguna, Daftar Halaman dan Layar, Model Data, API, Tech Stack dan Arsitektur, Kebutuhan Non Fungsional, Roadmap, Task untuk AI Coding, Prompt Pertama, dan Risiko, Asumsi, dan Pertanyaan Terbuka.
 
-- Write user stories in the form Sebagai peran, saya ingin aksi, supaya manfaat, and cover each P0 feature with at least one story.
+Aturan isi mode mendalam tetap seperti semula: tiap fitur utama punya ID, prioritas P0, P1, atau P2, deskripsi, aturan bisnis, dan kriteria penerimaan berbentuk daftar centang yang bisa diuji. User story berbentuk Sebagai peran, saya ingin aksi, supaya manfaat, dan tiap fitur P0 tercakup minimal satu story. Model data menyebut nama tabel, field, tipe, dan relasi. Tiap endpoint API menyebut method, path, auth, request, dan response. Halaman dan layar disebut namanya beserta tujuan, elemen utama, dan aksi utamanya.
 
-- Specify the data model with table names, fields, types, and relations, and specify each API endpoint with method, path, auth, request, and response.
+Alur klarifikasi 3 pertanyaan dan gerbang persetujuan arah berlaku juga sebelum mode mendalam.
 
-- Name real pages and screens with their purpose, main elements, and main action, so a design or coding agent can build them without guessing.
+## Roadmap dan task per fase
 
-## Break the PRD into tasks for AI coding
+Sesudah PRD disetujui, buat roadmap berjenjang tiga tingkat: fitur, sub-fitur di bawah tiap fitur, dan task di bawah tiap sub-fitur. Kelompokkan ke fase-fase dengan Fase 1 sebagai inti wajib ada, fase berikutnya pelengkap dan pengembangan. Sajikan sebagai daftar berjenjang yang bisa dicentang, beserta hitungan jumlah fitur, sub-fitur, dan task. Bila pengguna mau, sajikan juga sebagai papan status dengan kolom Belum mulai, Dikerjakan, Selesai, Gagal.
 
-- Break the work into small ordered tasks after the PRD sections, grouped by Fase 0 Setup, Fase 1 MVP inti, Fase 2 Pelengkap, and Fase 3 Rilis dan uji.
+Task diurutkan menurut ketergantungan: setup, auth, dan model data sebelum fitur yang memakainya. Tiap task cukup kecil untuk dikerjakan coding agent dalam satu langkah, dan menyebut konteks PRD yang diimplementasikannya serta kriteria selesainya.
 
-- Give every task an ID such as TASK-01, a title, its phase, the PRD context it implements, step by step instructions, the files to create or change, and a checklist for done.
+## Versi dan revisi lewat chat
 
-- End every task with a Prompt siap salin in its own code block, written as a complete instruction the user can paste into their coding agent without editing it first.
+- PRD diberi nomor versi, mulai dari versi 1, dan nomor versi tercantum di dokumennya.
+- Revisi diminta lewat chat bahasa natural, misalnya mengganti database atau menambah fitur. Setiap revisi menaikkan nomor versi dan mencatat ringkasan perubahan dari versi sebelumnya di dokumen, supaya riwayat keputusan terbaca.
+- Keluaran PRD adalah satu file Markdown yang bisa dilampirkan ke AI lain, ditambah satu prompt implementasi siap copy-paste untuk coding agent pilihan pengguna. Prompt implementasi itu mandiri: memuat konteks fitur, field data, elemen halaman, dan kriteria penerimaan yang relevan di dalam promptnya sendiri, karena coding agent mungkin tidak membaca seluruh PRD.
+- Sediakan juga satu Prompt Pertama untuk memulai proyek dari templat terpilih atau folder kosong, mencakup install, penyiapan database, dan menjalankan aplikasi secara lokal.
 
-- Make each prompt self contained by including the relevant feature, data fields, page elements, and acceptance criteria inside the prompt itself, because the coding agent may not read the whole PRD.
+## Penyampaian hasil
 
-- Order tasks by dependency, so setup, auth, and data model come before features that use them, and a user can work through them in order.
+- Sampaikan ringkasan singkat di chat: nama aplikasi, ruang lingkup versi pertama, stack, versi PRD, dan hitungan fitur, sub-fitur, serta task. File PRD Markdown lengkap dilampirkan agar bisa diunduh atau disalin.
+- Tawarkan langkah berikutnya sesudah penyerahan, misalnya merampingkan MVP, menambah fitur, atau membuatkan prompt task pertama saja. Jangan mulai mengoding aplikasinya kecuali pengguna memintanya.
+- Keluaran mengikuti aturan gaya token-saver, termasuk larangan em dash.
 
-- Add one Prompt Pertama at the end for starting the project from the chosen template or an empty folder, covering install, database setup, and running the app locally.
+## Alternatif untuk hasil lebih baik
 
-## Present and deliver the result
+- Minta codebase yang sudah ada, tangkapan layar, atau dokumen bila pengguna sudah punya aplikasi, dan tulis PRD sebagai rencana fitur di atas aplikasi itu, bukan proyek baru.
+- Pecah ide yang sangat besar menjadi PRD pertama untuk MVP dan daftar PRD lanjutan terpisah, bukan satu dokumen raksasa.
 
-- Present the result in Indonesian when the user writes in Indonesian, with technical terms kept in English where that is clearer, matching the language style of the source site.
+## Situs rujukan
 
-- Deliver a short summary in chat with the app name, MVP scope, stack, and task count, plus the full PRD as a Markdown document the user can download or copy.
-
-- Offer the next step after delivery, such as trimming the MVP, adding a feature, or generating the prompt for the first task only, and do not start coding the app unless the user asks for that.
-
-- Note honestly when a detail is your standard PRD practice rather than something copied from the site, because the site generation flow sits behind a Google sign in and its exact PRD headings are not public.
-
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
-## Websites
-
-- [Ngoding Pake AI](https://www.ngodingpakeai.com/) for the source flow this skill mirrors, turning an idea into a plan and tasks for AI coding, with template choices on its templates page. Carry in the user idea and template choice, and verify any public claim on the site itself because generation requires sign in.
-
-## Alternatives for better results
-
-- Ask for an existing codebase or a screenshot or document when the user already has an app, and write the PRD as a feature plan on top of that app instead of a new project.
-
-- Produce a one page mini PRD first when the idea is still vague, then expand it into the full template after the user confirms the MVP scope.
-
-- Split a very large idea into a first PRD for the MVP and a separate list of follow up PRDs, rather than one oversized document.
+- [Ngoding Pake AI](https://www.ngodingpakeai.com/) untuk alur sumber yang ditiru skill ini, mengubah ide menjadi rencana dan task untuk AI coding, dengan pilihan templat di halaman templatnya. Verifikasi klaim publik apa pun di situsnya langsung, karena generate di sana butuh masuk akun.
