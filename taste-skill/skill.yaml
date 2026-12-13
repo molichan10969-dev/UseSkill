@@ -1,0 +1,5 @@
+name: "taste-skill"
+title: "Taste Skill (Selera dan Arah Estetika Antarmuka)"
+description: "Dipakai saat pengguna membangun, mendesain ulang, atau meninjau landing page dan situs perusahaan, produk, toko, kafe, hotel, studio, SaaS, atau game, dan butuh penilaian selera serta arah estetika supaya tidak terasa generik atau buatan AI: arahan seni, tipografi, tata letak satu bagian per layar, foto dan UI produk nyata, momen gerak yang terukur, dan gerbang pemeriksaan akhir manual. Versi text-only: skrip pemeriksa, hook, dan aset gambar upstream tidak terpasang. Pengecualian: arah desain produk baru memakai frontend-design, sistem desain ui-ux-pro-max, acuan gaya merek awesome-design-md, memperbaiki antarmuka generik yang sudah ada unslop, peninjauan kepatuhan aksesibilitas dan UX web-design-guidelines."
+category: "Design"
+include_in_prompt: false

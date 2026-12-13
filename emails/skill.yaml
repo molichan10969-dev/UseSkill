@@ -1,0 +1,5 @@
+name: "emails"
+title: "Emails (Email Pemasaran)"
+description: "Dipakai saat pengguna menyusun rangkaian email pemasaran usaha sampingannya: email selamat datang, penawaran, tindak lanjut, dan pemberitahuan perubahan harga. Semua email adalah draf yang disetujui pengguna sebelum dikirim. Adaptasi pasar Indonesia: WhatsApp, Instagram, TikTok, Google Maps, Shopee, Tokopedia, Rupiah; pesan keluar draf saja dan angka tidak dikarang. Batas ASN: usaha sampingan di luar tugas resmi, tanpa fasilitas atau jabatan kantor, tidak melayani klien yang berurusan resmi dengan kantor pengguna. Pengecualian: konten dan kampanye memakai content-creation dan campaign-planning, analisis pesaing competitive-analysis, proposal penawaran proposal-builder, dokumen kebutuhan produk prd."
+category: "Marketing"
+include_in_prompt: false

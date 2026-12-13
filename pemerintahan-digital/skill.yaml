@@ -1,0 +1,5 @@
+name: "pemerintahan-digital"
+title: "Pemerintahan Digital (Penerus SPBE)"
+description: "Dipakai saat pengguna mengurus tata kelola dan arsitektur Pemerintahan Digital atau SPBE di OPD: telaahan arsitektur domain proses bisnis data aplikasi infrastruktur keamanan layanan, usulan aplikasi baru dan justifikasi tidak duplikasi, integrasi dan interoperabilitas data antar OPD, Satu Data dan metadata, layanan publik digital, manajemen risiko dan audit TIK, serta kesiapan evaluasi kematangan Indeks Pemerintah Digital dan bukti dukungnya. Peraturan wajib diverifikasi ulang dari sumber resmi pada setiap pemakaian dan angka kematangan tidak boleh dikarang. Pengecualian: perancangan produk aplikasi memakai prd, teknis data data-pipeline-builder dan sql-queries, server MCP mcp-builder, geospasial open-map-stack, kewajiban UU PDP compliance, insiden keamanan incident-response dan digital-forensik."
+category: "Government"
+include_in_prompt: false

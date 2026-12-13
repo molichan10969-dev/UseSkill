@@ -1,5 +1,5 @@
 name: "prd"
 title: "PRD"
-description: "Mengubah ide aplikasi dalam bahasa biasa jadi PRD dan task siap pakai untuk AI coding, seperti Ngoding Pake AI: 3 pertanyaan klarifikasi pilihan ganda berlabel Rekomendasi, ringkasan arah produk yang disetujui dulu, PRD 7 bab sebagai bawaan (Overview, Requirements, Core Features per fase, User Flow, Architecture, Database Schema, Tech Stack) dengan mode mendalam 17 bab untuk aplikasi besar, roadmap fitur, sub-fitur, dan task per fase, PRD berversi yang direvisi lewat chat, satu file Markdown plus prompt implementasi siap copy-paste per coding agent."
+description: "Mengubah ide aplikasi dalam bahasa biasa jadi PRD dan task siap pakai untuk AI coding, seperti Ngoding Pake AI: 3 pertanyaan klarifikasi pilihan ganda berlabel Rekomendasi, ringkasan arah produk yang disetujui dulu, PRD 7 bab sebagai bawaan (Overview, Requirements, Core Features per fase, User Flow, Architecture, Database Schema, Tech Stack) dengan mode mendalam 17 bab untuk aplikasi besar, roadmap fitur, sub-fitur, dan task per fase, PRD berversi yang direvisi lewat chat, paket keluaran tiga file terpisah (PRD.md, AGENTS.md generik untuk agent mana pun, daftar task per fase) plus prompt implementasi siap copy-paste per coding agent."
 category: "Work and knowledge"
 include_in_prompt: true

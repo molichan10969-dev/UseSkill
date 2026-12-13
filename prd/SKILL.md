@@ -56,16 +56,37 @@ Sesudah PRD disetujui, buat roadmap berjenjang tiga tingkat: fitur, sub-fitur di
 
 Task diurutkan menurut ketergantungan: setup, auth, dan model data sebelum fitur yang memakainya. Tiap task cukup kecil untuk dikerjakan coding agent dalam satu langkah, dan menyebut konteks PRD yang diimplementasikannya serta kriteria selesainya.
 
+## Paket keluaran: tiga file terpisah
+
+Keluaran skill ini adalah tiga file terpisah dalam satu folder proyek, bukan satu file gabungan. Alasan pemisahannya: AGENTS.md dibaca otomatis oleh coding agent tiap sesi sehingga harus pendek, sedangkan PRD panjang dan berversi; keduanya beda umur dan beda pembaca, jadi tidak digabung.
+
+1. **PRD.md**: apa yang dibangun, struktur 7 bab atau mode mendalam 17 bab, berversi, dan bisa dilampirkan ke AI lain.
+2. **AGENTS.md**: cara agent bekerja di repo itu, selalu dibuat bersamaan dengan PRD dan diletakkan di akar repo proyek, maksimal satu halaman.
+3. **Daftar task per fase**: fitur, sub-fitur, dan task yang bisa dicentang beserta hitungannya, dan papan status bila pengguna mau.
+
+Ditambah satu prompt implementasi siap copy-paste untuk coding agent pilihan pengguna, yang menyebut ketiga file itu sebagai pegangan agent: baca AGENTS.md dulu, lalu PRD.md, kerjakan task fase pertama. Prompt implementasi itu mandiri: memuat konteks fitur, field data, elemen halaman, dan kriteria penerimaan yang relevan di dalam promptnya sendiri, karena coding agent mungkin tidak membaca seluruh PRD. Sediakan juga satu Prompt Pertama untuk memulai proyek dari templat terpilih atau folder kosong, mencakup install, penyiapan database, dan menjalankan aplikasi secara lokal.
+
+## AGENTS.md
+
+AGENTS.md diturunkan dari keputusan di PRD, tanpa menduplikasi isi PRD. Wajib memuat:
+
+- Ringkasan proyek satu dua kalimat dan penunjuk ke PRD.md serta daftar task.
+- Perintah memasang dependensi, menjalankan aplikasi, menjalankan pengujian, dan membangun versi produksi sesuai stack yang dipilih.
+- Struktur folder dan konvensi kode.
+- Aturan pengerjaan task per fase: kerjakan fase berjalan sampai selesai dan teruji sebelum lanjut fase berikutnya, laporkan progres dengan mencentang task yang selesai.
+- Batas keamanan dan larangan eksplisit: jangan menulis kunci API, kata sandi, atau rahasia apa pun di kode atau repo; jangan mengubah skema database atau menghapus data tanpa persetujuan pengguna; jangan memasang library baru tanpa alasan yang dicatat; jangan mengubah file di luar ruang lingkup task.
+- Disiplin kerja ringkas: ubah hanya yang diminta, pilih cara paling sederhana, jangan overdesign.
+
+AGENTS.md ditulis generik supaya dibaca agent mana pun, Muse, Claude Code, Antigravity, Hermes, dan lainnya, bukan khusus satu agent. AGENTS.md hanya diperbarui bila stack, perintah, konvensi, atau batasnya berubah, bukan setiap revisi PRD.
+
 ## Versi dan revisi lewat chat
 
 - PRD diberi nomor versi, mulai dari versi 1, dan nomor versi tercantum di dokumennya.
 - Revisi diminta lewat chat bahasa natural, misalnya mengganti database atau menambah fitur. Setiap revisi menaikkan nomor versi dan mencatat ringkasan perubahan dari versi sebelumnya di dokumen, supaya riwayat keputusan terbaca.
-- Keluaran PRD adalah satu file Markdown yang bisa dilampirkan ke AI lain, ditambah satu prompt implementasi siap copy-paste untuk coding agent pilihan pengguna. Prompt implementasi itu mandiri: memuat konteks fitur, field data, elemen halaman, dan kriteria penerimaan yang relevan di dalam promptnya sendiri, karena coding agent mungkin tidak membaca seluruh PRD.
-- Sediakan juga satu Prompt Pertama untuk memulai proyek dari templat terpilih atau folder kosong, mencakup install, penyiapan database, dan menjalankan aplikasi secara lokal.
 
 ## Penyampaian hasil
 
-- Sampaikan ringkasan singkat di chat: nama aplikasi, ruang lingkup versi pertama, stack, versi PRD, dan hitungan fitur, sub-fitur, serta task. File PRD Markdown lengkap dilampirkan agar bisa diunduh atau disalin.
+- Sampaikan ringkasan singkat di chat: nama aplikasi, ruang lingkup versi pertama, stack, versi PRD, dan hitungan fitur, sub-fitur, serta task. Paket tiga file, PRD.md, AGENTS.md, dan daftar task, dilampirkan agar bisa diunduh atau disalin ke folder proyek.
 - Tawarkan langkah berikutnya sesudah penyerahan, misalnya merampingkan MVP, menambah fitur, atau membuatkan prompt task pertama saja. Jangan mulai mengoding aplikasinya kecuali pengguna memintanya.
 - Keluaran mengikuti aturan gaya token-saver, termasuk larangan em dash.
 

@@ -1,0 +1,5 @@
+name: "frontend-design"
+title: "Frontend Design (Anthropic)"
+description: "Dipakai saat pengguna membangun antarmuka produk baru atau membentuk ulang tampilan dan butuh arah desain yang khas dan disengaja, bukan tampilan templat generik: identitas visual, palet, tipografi, tata letak, dan tulisan antarmuka, dengan proses rencana desain, peninjauan terhadap brief, pembangunan, dan kritik diri. Pengecualian: menghasilkan sistem desain berdasarkan jenis produk memakai ui-ux-pro-max, acuan gaya merek tertentu awesome-design-md, memperbaiki antarmuka generik yang sudah ada unslop, peninjauan kepatuhan aksesibilitas dan UX web-design-guidelines, logo logo-design, diagram diagram-design, penilaian selera estetika taste-skill bila terpasang."
+category: "Design"
+include_in_prompt: false

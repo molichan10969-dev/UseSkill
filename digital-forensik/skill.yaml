@@ -1,0 +1,5 @@
+name: "digital-forensik"
+title: "Digital Forensik (DFIR Defensif)"
+description: "Dipakai saat pengguna menangani insiden keamanan pada sistem miliknya sendiri atau berizin tertulis dan butuh pengamanan serta analisis bukti: triase insiden, urutan volatilitas, akuisisi dan hash SHA-256, chain of custody, peta artefak memori disk log jaringan cloud, IOC dan pemetaan MITRE ATT&CK, linimasa gabungan, playbook ransomware phishing kebocoran data kompromi akun dan BEC, serta laporan pascainsiden dengan penilaian UU PDP, berdasarkan NIST SP 800-61, NIST SP 800-86, dan SANS PICERL. Alat forensik lokal hanya panduan untuk dijalankan pengguna di mesinnya. Pengecualian: manajemen dan komunikasi insiden layanan memakai incident-response, audit website dan server cyber_security, audit kode sumber security-audit, reverse engineering artefak rea, kewajiban UU PDP compliance. Tidak untuk membobol perangkat, enkripsi, atau kata sandi orang lain."
+category: "Security"
+include_in_prompt: false

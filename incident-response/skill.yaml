@@ -1,0 +1,5 @@
+name: "incident-response"
+title: "Incident Response (Manajemen Insiden Layanan)"
+description: "Dipakai saat pengguna menghadapi insiden layanan TI, misalnya 'layanan down', 'ada insiden', alert yang perlu dinilai tingkat keparahannya, update status di tengah insiden, atau menyusun postmortem tanpa menyalahkan sesudah pemulihan. Empat fase triase SEV1 sampai SEV4, komunikasi status berkala, mitigasi, dan postmortem, dalam Bahasa Indonesia untuk konteks OPD Pemprov Jabar; semua pesan keluar adalah draf yang disetujui pengguna sebelum dikirim. Pengecualian: pengamanan bukti dan investigasi teknis memakai digital-forensik, proses layanan ITIL memakai itsm-itil-standards, audit keamanan website dan server memakai cyber_security."
+category: "Security"
+include_in_prompt: false
