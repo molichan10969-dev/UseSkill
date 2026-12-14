@@ -1,0 +1,5 @@
+name: "cloudflare-deploy"
+title: "Cloudflare Deploy (Deploy ke Workers dan Pages)"
+description: "Dipakai hanya saat pengguna memilih deploy produknya ke Cloudflare Workers atau Pages, termasuk wrangler dan layanan pendukung Cloudflare. Kredensial tidak pernah lewat chat atau file. Pengecualian: jalur utama deploy produk pengguna tetap deploy-to-vercel."
+category: "Development"
+include_in_prompt: false

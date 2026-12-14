@@ -6,7 +6,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | Skill | File | Ukuran |
 |---|---|---|
 | ask-matt | 5 file | 36K |
-| awesome-design-md | 138 file | 4.2M |
+| awesome-design-md | 149 file | 4.1M |
 | browser_quiz_helper | 2 file | 8.0K |
 | business-pulse | 8 file | 52K |
 | campaign-planning | 3 file | 16K |
@@ -16,6 +16,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | civil-engineering-lelang-pengadaan | 7 file | 32K |
 | close-month | 3 file | 16K |
 | close-plan | 3 file | 20K |
+| cloudflare-deploy | 301 file | 1.9M |
 | code-review | 4 file | 20K |
 | codebase-design | 6 file | 28K |
 | competitive-analysis | 3 file | 16K |
@@ -33,12 +34,14 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | deep-research | 6 file | 32K |
 | deploy-to-vercel | 3 file | 20K |
 | diagnosing-bugs | 4 file | 24K |
-| diagram-design | 342 file | 6.6M |
+| diagram-design | 354 file | 6.7M |
 | digital-forensik | 5 file | 28K |
 | doc-coauthoring | 3 file | 28K |
 | domain-modeling | 6 file | 28K |
 | emails | 8 file | 60K |
 | frontend-design | 4 file | 32K |
+| gh-address-comments | 4 file | 24K |
+| gh-fix-ci | 4 file | 28K |
 | graphify | 11 file | 96K |
 | grill-me | 4 file | 16K |
 | grill-with-docs | 4 file | 16K |
@@ -48,18 +51,20 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | implement | 4 file | 16K |
 | improve-codebase-architecture | 5 file | 28K |
 | incident-response | 3 file | 16K |
+| internal-comms | 8 file | 40K |
 | inventory-planner | 8 file | 60K |
 | invoice-chase | 8 file | 36K |
 | itsm-itil-standards | 4 file | 80K |
 | kak-pengadaan-ti | 7 file | 44K |
 | karpathy-guidelines | 4 file | 28K |
+| kinerja-prakom-angka-kredit | 9 file | 40K |
 | launch | 7 file | 52K |
 | lead-finder | 8 file | 36K |
 | logo-design | 1465 file | 14M |
 | long-term-investing | 2 file | 20K |
 | long_browser_form_entry | 3 file | 8.0K |
 | mcp-builder | 9 file | 164K |
-| open-map-stack | 26 file | 484K |
+| open-map-stack | 33 file | 512K |
 | outreach-composer | 7 file | 32K |
 | pemerintahan-digital | 9 file | 36K |
 | penata-ruang | 9 file | 44K |
@@ -80,7 +85,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | seo-ai-visibility | 8 file | 36K |
 | skill-creator | 10 file | 152K |
 | sql-queries | 3 file | 16K |
-| taste-skill | 28 file | 548K |
+| taste-skill | 39 file | 588K |
 | tdd | 6 file | 28K |
 | teach | 7 file | 36K |
 | to-tickets | 4 file | 20K |
@@ -89,8 +94,8 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | ui-ux-pro-max | 46 file | 3.2M |
 | unslop | 11 file | 124K |
 | vercel-composition-patterns | 15 file | 84K |
-| vercel-react-best-practices | 77 file | 424K |
+| vercel-react-best-practices | 77 file | 336K |
 | web-design-guidelines | 4 file | 20K |
 | webapp-testing | 7 file | 40K |
 
-Total 87 skill, 2585 file.
+Total 92 skill, 2952 file.

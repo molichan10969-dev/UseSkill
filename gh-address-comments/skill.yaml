@@ -1,0 +1,5 @@
+name: "gh-address-comments"
+title: "GH Address Comments (Menjawab Komentar Review PR)"
+description: "Dipakai saat pengguna menanggapi komentar review pada pull request repo miliknya: komentar dikelompokkan, perbaikan dikerjakan satu per satu, dan balasan per komentar disiapkan sebagai draf persetujuan sebelum diposting. Pengecualian: memberi telaah diff memakai code-review, kegagalan CI gh-fix-ci."
+category: "Development"
+include_in_prompt: false

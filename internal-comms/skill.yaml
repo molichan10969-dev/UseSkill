@@ -1,0 +1,5 @@
+name: "internal-comms"
+title: "Internal Comms (Komunikasi Internal Dinas)"
+description: "Dipakai saat pengguna menyusun komunikasi internal dinas OPD Pemprov Jabar: memo internal, pengumuman pemeliharaan atau gangguan layanan aplikasi, laporan status berkala bidang untuk atasan, dan FAQ sosialisasi. Keluaran draf yang disetujui pengguna sebelum dikirim, tidak pernah terkirim otomatis. Pengecualian: penyusunan dokumen bersama memakai doc-coauthoring, pemasaran usaha sampingan emails dan copywriting, dokumen resmi bertemplat Dinas Bina Marga mengikuti aturan dokumen resmi."
+category: "Development"
+include_in_prompt: false

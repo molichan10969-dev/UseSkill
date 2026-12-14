@@ -1,0 +1,5 @@
+name: "gh-fix-ci"
+title: "GH Fix CI (Memperbaiki CI GitHub yang Gagal)"
+description: "Dipakai saat GitHub Actions atau pemeriksaan CI pada repo pengguna gagal dan perlu dibaca lognya, ditentukan akar masalahnya, dan disusun rencana perbaikannya, dengan perubahan kode hanya sesudah persetujuan pengguna. Hanya repo milik pengguna atau yang ia beri akses; token tidak pernah lewat chat. Pengecualian: bug aplikasi memakai diagnosing-bugs, telaah diff code-review, komentar pull request gh-address-comments."
+category: "Development"
+include_in_prompt: false
