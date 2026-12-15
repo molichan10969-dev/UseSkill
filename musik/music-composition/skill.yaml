@@ -1,0 +1,5 @@
+name: "music-composition"
+title: "Music Composition (Teori, Komposisi, Aransemen)"
+description: "Dipakai saat tugas menyangkut komposisi musik, teori musik, akor, harmoni, melodi, kontrapung, aransemen, orkestrasi, penulisan lagu, atau analisis musik: keputusan konkret akor bentuk melodi groove struktur dan aransemen untuk musik latar video, jingle produk, lagu konten usaha sampingan, dan musik relaksasi piano, dalam Bahasa Indonesia. Bukan DAW, generator MIDI, mixing, atau mastering. Pengecualian: prompt generator musik AI memakai music-prompt."
+category: "Musik"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "bang-motion"
+title: "Bang Motion (Motion Graphic dan Explainer HTML)"
+description: "Dipakai saat pengguna membuat motion graphic, opener, promo, bumper, kinetic typography, atau video explainer 16:9 dan 9:16 sebagai satu index.html mandiri yang bergerak seperti video, bukan slide: satu dunia berkesinambungan, kamera bergerak, subjek persisten, teks di dalam adegan, menu konsep opener, dan enam gaya explainer. Ekspor MP4 lewat kemampuan video Muse atau FFmpeg terpisah dengan persetujuan. Pengecualian: prinsip gerak dan easing antarmuka memakai motion-design, video pendek vertikal dan caption reel-core, arah desain frontend-design, diagram diagram-design."
+category: "Video"
+include_in_prompt: false

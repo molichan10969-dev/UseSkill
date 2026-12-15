@@ -1,0 +1,5 @@
+name: "music-prompt"
+title: "Music Prompt (Prompt Generator Musik AI)"
+description: "Dipakai saat tugas menyangkut prompt Suno, prompt Udio, prompt Lyria, ElevenLabs Music, Stable Audio, atau generator musik AI lain: prompt siap tempel, taksonomi meta-tag, alur Style dan Lyrics, aturan tiap model, lirik dan struktur lagu Bahasa Indonesia untuk musik latar video, jingle, dan lagu. Hanya teks prompt, tidak memanggil API. Pengecualian: keputusan teori komposisi akor dan aransemen memakai music-composition."
+category: "Musik"
+include_in_prompt: false

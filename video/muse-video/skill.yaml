@@ -1,0 +1,5 @@
+name: "muse-video"
+title: "Muse Video (Praproduksi, Naskah, dan Storyboard)"
+description: "Dipakai saat pengguna merencanakan video sebelum produksi: perencanaan video, naskah video, storyboard per adegan, arahan seni, palet warna, arahan kamera, dan prompt per panel dalam Bahasa Indonesia, lewat enam peran kru virtual sutradara penulis sinematografer artistik VFX dan suara dengan gerbang telaah tiap tahap, untuk video penjelasan dinas, promosi produk, dan konten usaha sampingan. Merencanakan saja, tidak me-render. Pengecualian: pembuatan motion graphic HTML memakai bang-motion, aturan video pendek vertikal dan caption reel-core, prinsip gerak antarmuka motion-design, naskah pemasaran umum copywriting dan content-creation."
+category: "Video"
+include_in_prompt: false

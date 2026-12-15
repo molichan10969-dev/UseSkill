@@ -1,0 +1,5 @@
+name: "reel-core"
+title: "Reel Core (Video Pendek Vertikal dan Caption)"
+description: "Dipakai saat pengguna membuat video pendek vertikal untuk Reels, Shorts, atau TikTok: house rules format dan safe area, caption sorot per kata, level audio, render deterministik, gerbang QA sebelum terbit, catatan kegagalan render, dan panduan memilih dari 66 gaya video. Naskah Bahasa Indonesia untuk konten dinas dan usaha sampingan, render lewat kemampuan video Muse atau perkakas lokal yang disetujui. Pengecualian: motion graphic HTML dan explainer memakai bang-motion, prinsip gerak antarmuka motion-design, naskah pemasaran umum copywriting dan content-creation."
+category: "Video"
+include_in_prompt: false

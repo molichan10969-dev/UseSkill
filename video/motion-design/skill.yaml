@@ -1,0 +1,5 @@
+name: "motion-design"
+title: "Motion Design (Animasi dan Gerak Antarmuka)"
+description: "Dipakai saat tugas menyangkut animasi, transisi, micro-interaction, easing, atau motion design pada antarmuka aplikasi, Space, dan widget: maksud gerak, kepribadian gerak, tabel durasi, pemilihan easing, koreografi banyak elemen, dan 12 prinsip Disney untuk UI, diterapkan lewat CSS, Framer Motion, GSAP, atau Lottie. Tidak selalu aktif, hanya untuk tugas gerak. Pengecualian: arah desain antarmuka baru memakai frontend-design, selera estetika taste-skill, design system ui-ux-pro-max, memperbaiki antarmuka unslop, telaah kepatuhan web-design-guidelines, diagram diagram-design."
+category: "Video"
+include_in_prompt: false
