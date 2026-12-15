@@ -8,6 +8,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | ask-matt | 5 file | 36K |
 | awesome-design-md | 149 file | 4.1M |
 | browser_quiz_helper | 2 file | 8.0K |
+| build-your-own-mentor | 6 file | 52K |
 | business-pulse | 8 file | 52K |
 | campaign-planning | 3 file | 16K |
 | cash-flow-snapshot | 6 file | 36K |
@@ -98,4 +99,4 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri.
 | web-design-guidelines | 4 file | 20K |
 | webapp-testing | 7 file | 40K |
 
-Total 92 skill, 2952 file.
+Total 93 skill, 2958 file.

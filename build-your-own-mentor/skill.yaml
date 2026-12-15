@@ -1,0 +1,5 @@
+name: "build-your-own-mentor"
+title: "Build Your Own Mentor (Bangun dari Nol dan Awesome List)"
+description: "Dipakai saat pengguna ingin belajar pemrograman dengan membangun ulang teknologi dari nol, misalnya membuat web server, database, Git, shell, search engine, framework, atau neural network sendiri dalam JavaScript, TypeScript, PHP, Python, atau Node.js, dipandu milestone per sesi sampai hasilnya jalan, atau saat pengguna mencari rujukan awesome list untuk topik seperti PHP, JavaScript, GIS, security, database, testing, dan self-hosted. Katalog tutorial dan daftar hanya judul dan tautan, diverifikasi sebelum direkomendasikan. Pengecualian: rencana belajar umum memakai teach, pembangunan fitur aplikasi nyata implement dan tdd, perencanaan produk prd."
+category: "Learning"
+include_in_prompt: false
