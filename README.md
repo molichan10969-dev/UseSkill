@@ -73,13 +73,13 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri, kecu
 | penata-ruang | 9 file | 27K |
 | pengadaan-umum | 9 file | 36K |
 | pentest-offense | 9 file | 23K |
-| percintaan | 4 file | 13K |
 | performance-analytics | 3 file | 23K |
 | prd | 3 file | 13K |
 | pricing | 8 file | 42K |
 | product-marketing | 5 file | 27K |
 | proposal-builder | 8 file | 14K |
 | prototype | 6 file | 18K |
+| psikologi | 5 file | 23K |
 | rea | 2 file | 9K |
 | read-book | 7 file | 19K |
 | restock | 3 file | 10K |
