@@ -38,6 +38,7 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri, kecu
 | diagram-design | 354 file | 5.9M |
 | digital-forensik | 5 file | 15K |
 | doc-coauthoring | 3 file | 18K |
+| documents_checklist_reconciliation | 3 file | 3K |
 | domain-modeling | 6 file | 11K |
 | emails | 8 file | 43K |
 | frontend-design | 4 file | 23K |
@@ -97,6 +98,6 @@ Setiap folder adalah satu skill dengan `SKILL.md` dan `skill.yaml` sendiri, kecu
 | unslop | 11 file | 98K |
 | vercel-composition-patterns | 15 file | 51K |
 | vercel-react-best-practices | 77 file | 140K |
-| video | 64 file | 323K |
+| video | 79 file | 344K |
 | web-design-guidelines | 4 file | 12K |
 | webapp-testing | 7 file | 23K |
