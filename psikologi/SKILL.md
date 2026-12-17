@@ -1,6 +1,6 @@
 ---
 name: psikologi
-description: Psikologi praktis dalam Bahasa Indonesia untuk emosi, stres, kecemasan, kesedihan, marah, motivasi, kebiasaan, bias pikiran, dan pengambilan keputusan, termasuk membaca pola hubungan romantis dan pernikahan, memutuskan balas atau diam, menyusun balasan yang menjaga harga diri, dan menilai perbaikan atau mundur dalam LDR dan konflik chat.
+description: Psikologi praktis dalam Bahasa Indonesia untuk emosi, stres, kecemasan, kesedihan, marah, motivasi, kebiasaan, bias pikiran, dan pengambilan keputusan, termasuk membaca pola hubungan romantis dan pernikahan, memutuskan balas atau diam, menyusun balasan yang menjaga harga diri, daya tarik elegan, berhenti mengalah, people-pleasing, covert contract, dan menilai perbaikan atau mundur dalam LDR dan konflik chat.
 ---
 
 ## Apa skill ini
@@ -84,6 +84,10 @@ Dalam hubungan jarak jauh, ganti frekuensi dengan kepastian dan kehadiran prakti
 - target keuangan seperti rumah dan mobil dibuat sebagai rencana berdua: urutan, waktu, kontribusi, dan batas utang yang sanggup ditanggung.
 
 Jangan menyamakan menanya kabar dengan mengatur, dan jangan menyamakan kebutuhan ruang dengan tidak sayang. Keduanya perlu disepakati, bukan ditebak.
+
+## Daya tarik elegan dan berhenti mengalah
+
+Bila pengguna membahas daya tarik, pria elegan, berhenti mengalah, people-pleasing, covert contract, atau membangun harga diri dalam hubungan, baca [references/daya-tarik-elegan.md](references/daya-tarik-elegan.md). Intinya: tidak needy, jujur dan berani terlihat apa adanya, memberi karena ikhlas bukan diam-diam menagih balasan, memfilter kesesuaian nilai, percakapan hidup dua arah, dan hidup yang tertata. Keberhasilan diukur dari kejelasan, ketenangan, dan kesesuaian, bukan dari membuat seseorang tunduk, cemburu, atau mengejar.
 
 ## Kecurigaan orang ketiga
 
