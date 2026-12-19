@@ -1,0 +1,23 @@
+name: video_reference_match
+title: Samakan Video Contoh
+description: Periksa kesesuaian gerak dan tampilan sebelum membuat video seperti contoh atau referensi, misalnya gambarnya tidak bergerak, kurang 3D, sama persis dengan video, atau tangan whiteboard tidak pas di objek, dengan storytelling-animasi tetap memimpin isi ceritanya.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 4324ffca-662b-4e8c-bf65-d01f50ae2c27
+  - cb8720b2-28d8-4d28-b1e2-2be72a0f72a2
+  - e8492fa7-6134-447f-b9b5-e0a3b99f2af4
+  - 4dd1ab50-74fe-44ae-9425-9c8a22b65002
+  - 01e542d5-6b22-4f6d-9490-4fea30a4cb58
+  - c0148a58-23b5-4c0d-8513-a8ecc9a3e300
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install work recreating a reference video, user corrections that the image does not move, the look is not 3D enough, or a drawing hand misses its object fall, and each build states its motion and look tradeoff or shows a short sample before the full render
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-18 a whiteboard book video needed repeated correction because the drawing hand did not move over the object, stroked in the wrong direction and place, drew too slowly against the narration, and entered from above instead of below. On 2026-12-19 a reference Short was first rebuilt from still illustrations with zoom, so the user said the image did not move and asked for exactly the same animation, then a moving stickman version was rejected as not 3D enough like the reference, then a 3D-look version still had characters that did not act. Each iteration traded motion against look without stating that tradeoff or testing a short sample first. The user-owned storytelling-animasi skill leads story modes and now records the whiteboard hand rules and the 3D style, but it has no step that separates flow, look, subject motion and audio in the reference, discloses which combination the available tools can reach, or verifies subject movement in extracted frames before delivery, so this narrow companion adds only that checking layer.
+  review_after: 2027-01-19T07:31:00+07:00
+  reviewed_at: 2026-12-19T07:31:00+07:00

@@ -1,0 +1,5 @@
+name: "directing-stickman-videos"
+title: "Directing Stickman Videos (stickman-video-director)"
+description: "Dipakai saat pengguna meminta video stickman, kartun cerita pendek, whiteboard, atau explainer faceless untuk Shorts, Reels, dan TikTok dengan tokoh bergerak per frame: dua mesin, Model Engine untuk storyboard dan prompt generator video eksternal, Code Engine untuk aset berlapis yang dianimasikan kode dan dirender lokal dengan narasi, caption, dan efek suara, 20 gaya visual. Terpasang text-only dari doorlessai/stickman-video-director lisensi MIT pada 2026-12-19 atas persetujuan pengguna setelah checkpoint keamanan; script, aset gambar, dan pustaka audio sumber tidak disalin dan tidak dijalankan, jadi bagian yang bergantung pada script autopilot diganti render lokal Muse. Pengecualian: isi cerita kampung dan dongeng storytelling-animasi, kesesuaian gerak dan tampilan video contoh video_reference_match, format vertikal reel-core, konsistensi wajah wajah-konsisten."
+category: "Video"
+include_in_prompt: false

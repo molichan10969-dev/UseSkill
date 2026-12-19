@@ -1,0 +1,23 @@
+name: documents_checklist_reconciliation
+title: Documents Checklist Reconciliation
+description: Reconcile a document set against the user's numbered list, named units and exact titles before delivery, amending the documents skill.
+category: Work and knowledge
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 7d607e4f-e8da-451a-aaf7-385bed21a011
+  - e62d50e1-828e-4a72-b0c2-3c99767d47a8
+  - 325633b7-4f23-4443-8db6-3318023730f6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install document work from a user list, user corrections for a skipped numbered item, a missing named unit, an expanded title or a wrong cover type fall, and delivery reports the list reconciliation
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-15 two separate document tasks needed user correction on scope reconciliation. A book-style plan document omitted a named unit and used letterhead where a book cover belonged. A five-item school document set expanded item 3 beyond its checklist title and jumped from item 3 to item 5 on the assistant's own ease reasoning, prompting the user to ask why item 4 was skipped. The shipped documents skill says preserve requested scope and verify output, but gives no step to reconcile against the user's numbered list, named units, exact titles and document genre before delivery. Skill search found no skill covering that step.
+  review_after: 2027-01-15T03:46:00+07:00
+  reviewed_at: 2026-12-16T03:46:00+07:00

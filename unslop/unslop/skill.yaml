@@ -1,0 +1,5 @@
+name: "unslop"
+title: "Unslop (Perombakan Tampilan UI)"
+description: "Dipakai saat pengguna meminta memperbaiki, merombak, atau mengaudit tampilan UI yang kelihatan generik atau buatan AI, pada dashboard, aplikasi web, atau landing page (Next.js, React, Vue, Svelte, Tailwind, HTML biasa): audit slop dulu, tetapkan arah desain, sampaikan arah itu ke pengguna sebelum mengubah apa pun, lalu kerjakan per tahap. Pengecualian: review kepatuhan aksesibilitas dan UX tetap web-design-guidelines, logo dan brand mark tetap logo-design, diagram tetap diagram-design. Fitur story video TIDAK AKTIF di Muse (butuh Playwright dan ffmpeg, jangan dipasang), dan pembuatan gambar lewat layanan eksternal berbayar tidak pernah dijalankan tanpa persetujuan eksplisit pengguna untuk setiap pembuatannya."
+category: "Design"
+include_in_prompt: false

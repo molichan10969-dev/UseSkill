@@ -1,0 +1,26 @@
+name: relationship_conflict_sequence
+title: Urutan Langkah Konflik Hubungan
+description: Beri urutan langkah yang tidak bertentangan dan draf balasan pendek yang bisa dikirim saat konflik pasangan akut, misalnya diam atau balas, bingung harus bagaimana, merasa tidak diberi solusi, bertanya berulang soal siapa yang salah dan ada orang ketiga, atau meminta balasan chat yang jangan panjang, dengan psikologi tetap memimpin isi psikologi dan percintaannya.
+category: Personal planning
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 4ba96199-2a84-4c91-9973-4c49efb7639c
+  - ac6b5e00-b69a-4ee0-ab39-76b3fa9881ed
+  - 52f0fcf6-9731-4a6e-88c7-03ae537b1263
+  - 60fcc1c7-9745-449b-aa09-5ebbe086d09b
+  - da81b703-4b44-4af2-b784-84208d80d8db
+  - b97e57d5-d2f5-42a9-86f2-69612664acb6
+  - be44a97e-51a3-4a66-8e2d-8a7bfa77fe02
+  - dc9c87fb-6606-48a3-b5e3-325446c0d078
+  - 7a3eed0e-1e1d-42e1-a847-3e3fa19cea28
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install acute relationship conflict advice, user corrections that the advice contradicts itself on silence versus replying, gives no solution, makes the user the only one admitting fault, misreads a third person named in a chat, or that a draft reply is too long to send fall, and each answer leads with the step for today plus when any later step would happen
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-17 a long acute relationship conflict conversation needed repeated user correction even though the user-owned psikologi skill already said to give a clear recommendation and one next step. Silence and archiving were advised in one turn and one later apology message in another without the timeline being stated up front, so the user said the advice confused him. He also objected that he alone kept admitting fault after yielding many times, worried the analysis might be biased toward his side, corrected the role of a third person named in the chat, and finally said no solution had been given. The psikologi skill puts the one step at the end, separates silence and replying into different sections with no sequence or reassessment trigger, and has no balanced-accountability or third-person identity check, so this narrow companion adds only that sequencing and checking layer while psikologi keeps leading the substance. On 2026-12-18 the partner apologised and the user asked what to chat back, then corrected the draft as too long to send himself and dictated the points and phrasing to add, so a sendable-draft section was added requiring one short message in the user's own casual chat voice with dictated points folded in.
+  review_after: 2027-01-19T07:31:00+07:00
+  reviewed_at: 2026-12-19T07:31:00+07:00

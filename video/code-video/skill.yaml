@@ -1,0 +1,5 @@
+name: "code-video"
+title: "Code Video (Video Pendek dari Kode, Render Langsung MP4)"
+description: "Dipakai saat pengguna meminta video pendek dibuat dengan kode dan hasil akhirnya langsung file MP4, bukan HTML yang diunduh sendiri: agent bertanya dulu kebutuhan, menulis prompt tujuh blok, menggambar tiap frame dengan Canvas WebGL atau Three.js sebagai fungsi waktu, lalu me-render frame demi frame jadi MP4, dengan tujuh gaya teruji pixel art, retro arcade, hand-drawn, 3D low-poly, UI motion, history explainer, dan bebas. Pengecualian: cerita karakter kelurahan dan voice over animasi-yona, kehalusan gerak dan kamera pro-3d-animator, akting dialog every-frame-is-code, premis naskah storytelling-animasi, format vertikal reel-core, motion graphic HTML bang-motion."
+category: "Video"
+include_in_prompt: false

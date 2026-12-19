@@ -1,0 +1,5 @@
+name: "pro-3d-animator"
+title: "Pro 3D Animator (Prinsip Animasi, Easing, Kamera, Gaya Visual Three.js)"
+description: "Dipakai saat pengguna meminta animasi 3D yang geraknya halus dan tidak kaku, prinsip animasi film, easing, ancang-ancang, squash and stretch, gerakan susulan, bahasa kamera sinematik, gaya visual low-poly atau puffy atau clay, model karakter dan kucing ter-rig, sound design animasi, atau QA sebelum video dikirim: jalur Three.js satu file HTML, 14 gaya visual, timing sheet, kamera sebagai karakter. Pengecualian: cerita dan karakter kelurahan Pak Darsa dan Bu Rini serta alur skrip blok emosi dan voice over animasi-yona, premis naskah storytelling-animasi, perencanaan muse-video, format vertikal reel-core, konsistensi wajah wajah-konsisten, motion graphic HTML bang-motion, prinsip gerak antarmuka motion-design, musik music-composition dan music-prompt."
+category: "Video"
+include_in_prompt: false
