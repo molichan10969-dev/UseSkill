@@ -1,0 +1,5 @@
+name: "yt-comment"
+title: "yt-comment (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta strategi dan draf balasan komentar YouTube, komentar terpin, dan memancing diskusi. Draf saja, tidak dikirim otomatis. Pengecualian: caption dan konten content-creation."
+category: "Video"
+include_in_prompt: false

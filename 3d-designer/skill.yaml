@@ -1,0 +1,5 @@
+name: "3d-designer"
+title: "3D Designer (Modeling, Tekstur PBR, Lighting, Render, Optimasi Web)"
+description: "Dipakai saat pengguna meminta visual 3D bukan animasi tokoh: render produk atau marketing, aset 3D untuk web WebGL atau AR, ilustrasi 3D dan brand art, model untuk cetak 3D, atau optimasi aset 3D supaya ringan, dengan pipeline modeling, UV dan tekstur PBR, lighting tiga titik dan HDRI, komposisi kamera fotografis, render dan color grade, lalu optimasi polygon, baked texture, kompresi Draco dan LOD. Pengecualian: gerak dan kamera animasi pro-3d-animator, tokoh chibi berdialog animasi-yona, jalan tokoh rig-lokomosi-ik, akting dialog every-frame-is-code, render MP4 code-video, gambar 2D dan poster biasa frontend-design atau diagram-design."
+category: "Desain"
+include_in_prompt: false

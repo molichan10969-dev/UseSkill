@@ -1,0 +1,5 @@
+name: "storybook_2d_flat_video"
+title: "Storybook 2D Flat Video"
+description: "Dipakai saat pengguna meminta video storybook 2D flat, buku cerita datar bergambar untuk dongeng dan cerita anak vertikal. Pengecualian: isi dongeng storytelling-animasi, tokoh 3D animasi-yona, format vertikal reel-core."
+category: "Video"
+include_in_prompt: false

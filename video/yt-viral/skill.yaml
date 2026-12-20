@@ -1,0 +1,5 @@
+name: "yt-viral"
+title: "yt-viral (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta analisis viralitas YouTube, pola video yang meledak, swipe file dan peluang topik. Pengecualian: retensi yt-retention, perencanaan yt-plan."
+category: "Video"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "yt-script"
+title: "yt-script (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta naskah YouTube dengan formula hook dan hook yang dinilai skornya sebelum produksi. Pengecualian: naskah cerita animasi storytelling-animasi, judul thumbnail yt-package."
+category: "Video"
+include_in_prompt: false

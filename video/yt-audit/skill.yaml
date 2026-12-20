@@ -1,0 +1,5 @@
+name: "yt-audit"
+title: "yt-audit (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta audit channel YouTube, menilai kesehatan channel, video mana yang bekerja dan mana yang tidak, dari data channelnya. Pengecualian: retensi per video yt-retention, perencanaan yt-plan."
+category: "Video"
+include_in_prompt: false

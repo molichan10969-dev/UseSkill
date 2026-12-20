@@ -1,0 +1,5 @@
+name: "video_presenter_replacement"
+title: "Video Presenter Replacement"
+description: "Dipakai saat pengguna meminta mengganti presenter dalam video dengan tokoh atau avatar lain sambil mempertahankan gerak dan penyampaian. Pengecualian: konsistensi wajah wajah-konsisten, tokoh cerita animasi-yona, format vertikal reel-core. Hanya wajah dan tokoh yang berhak dipakai pengguna."
+category: "Video"
+include_in_prompt: false

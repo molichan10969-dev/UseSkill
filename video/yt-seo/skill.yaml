@@ -1,0 +1,5 @@
+name: "yt-seo"
+title: "yt-seo (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta SEO YouTube, judul deskripsi tag dan kata kunci supaya ditemukan pencarian. Pengecualian: packaging yt-package, SEO web seo-ai-visibility."
+category: "Video"
+include_in_prompt: false

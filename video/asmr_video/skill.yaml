@@ -1,0 +1,5 @@
+name: "asmr_video"
+title: "ASMR Video"
+description: "Dipakai saat pengguna meminta video ASMR vertikal: suara hujan, alam, mendaki, atau suasana tenang dengan overlay dunia hidup dan audio menenangkan sebagai pemeran utama. Pengecualian: cerita tokoh berdialog animasi-yona, musik music-composition dan music-prompt, format vertikal reel-core."
+category: "Video"
+include_in_prompt: false

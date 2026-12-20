@@ -1,0 +1,5 @@
+name: "tilt_shift_video"
+title: "Tilt-Shift Video (Kampung Maket)"
+description: "Dipakai saat pengguna meminta video tilt-shift kampung maket, dunia miniatur seperti diorama dengan blur tilt-shift vertikal. Pengecualian: tokoh berdialog animasi-yona, desain model 3d-designer, format vertikal reel-core."
+category: "Video"
+include_in_prompt: false

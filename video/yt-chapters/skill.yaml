@@ -1,0 +1,5 @@
+name: "yt-chapters"
+title: "yt-chapters (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta chapter atau timestamp YouTube dari transkrip video. Pengecualian: edit video yt-edit, SEO yt-seo."
+category: "Video"
+include_in_prompt: false

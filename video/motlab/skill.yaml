@@ -1,0 +1,5 @@
+name: "motlab"
+title: "Motlab (Video as Code Canvas WebCodecs, Gaya dan Aset)"
+description: "Dipakai saat pengguna meminta video as code dengan adegan canvas dirender WebCodecs di Chrome headless, membangun video dari referensi, gaya motlab, aset, template 2D 3D dan p5, review viewer sebelum render penuh. Pengecualian: keluaran MP4 ringkas code-video, akting dialog every-frame-is-code, gerak kamera pro-3d-animator, tokoh cerita animasi-yona, format vertikal reel-core."
+category: "Video"
+include_in_prompt: false

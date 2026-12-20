@@ -1,0 +1,5 @@
+name: "yt-plan"
+title: "yt-plan (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta rencana unggahan YouTube seminggu atau sebulan, kalender konten, urutan posting sesuai kapasitas nyata. Pengecualian: ide dan naskah yt-script, audit yt-audit."
+category: "Video"
+include_in_prompt: false

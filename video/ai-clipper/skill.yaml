@@ -1,0 +1,5 @@
+name: "ai-clipper"
+title: "AI Clipper (Potong Video Panjang Jadi Klip Pendek dari Link)"
+description: "Dipakai saat pengguna mengirim link video panjang YouTube, podcast, livestream, atau rekaman dan meminta dipotong-potong jadi klip pendek highlight untuk TikTok, Reels, dan Shorts, pekerjaan clipper: unduh sumber yang berhak dipakai, transkrip, pilih momen hook dari transkrip atau timestamp yang disebut pengguna, potong vertikal 1080x1920 atau horizontal, caption, watermark handle, loudness rapi, ekspor MP4 siap unggah beserta judul dan deskripsi tiap klip. Pengecualian: membuat video animasi baru animasi-yona dan skill gaya video, bedah cara video dibuat rea-video, format vertikal dan caption reel-core, unggah otomatis tidak dilakukan tanpa persetujuan."
+category: "Video"
+include_in_prompt: false

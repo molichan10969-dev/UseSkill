@@ -1,0 +1,5 @@
+name: "yt-edit"
+title: "yt-edit (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta daftar keputusan edit dari transkrip, memotong dead air dan bagian lemah sebelum render. Pengecualian: memotong klip pendek ai-clipper dan yt-shorts, produksi animasi skill video lain."
+category: "Video"
+include_in_prompt: false

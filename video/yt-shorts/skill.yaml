@@ -1,0 +1,5 @@
+name: "yt-shorts"
+title: "yt-shorts (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta memilih dan memotong Shorts dari video panjang channel sendiri untuk YouTube Shorts. Pengecualian: pekerjaan clipper dari link ai-clipper, format vertikal reel-core."
+category: "Video"
+include_in_prompt: false

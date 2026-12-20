@@ -1,0 +1,5 @@
+name: "hidup_video"
+title: "Hidup Video (Living-World Overlay)"
+description: "Dipakai saat pengguna meminta video overlay dunia hidup, suasana kampung atau lingkungan yang terasa hidup dengan elemen bergerak di atas gambar atau adegan dasar. Pengecualian: tokoh berdialog animasi-yona, premis storytelling-animasi, format vertikal reel-core."
+category: "Video"
+include_in_prompt: false

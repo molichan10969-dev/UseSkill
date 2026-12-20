@@ -1,0 +1,5 @@
+name: "yt-retention"
+title: "yt-retention (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta membaca retensi YouTube, titik penonton pergi, dan perbaikan hook serta struktur dari grafik retensi. Pengecualian: audit channel yt-audit, viralitas yt-viral."
+category: "Video"
+include_in_prompt: false

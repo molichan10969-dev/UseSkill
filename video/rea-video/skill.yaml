@@ -1,0 +1,5 @@
+name: "rea-video"
+title: "REA Video (Bedah dan Rekonstruksi Video Contoh)"
+description: "Dipakai saat pengguna mengirim video contoh dan bertanya video ini dibuat bagaimana, apakah AI, bahan dan alatnya apa, atau minta dibuatkan yang seperti itu: bedah shot demi shot membedakan rekaman asli, AI, 3D, 2D, kode, dan gambar diam, lapisan caption dan stiker, suara dan musik, ritme edit, lalu rencana rekonstruksi yang bisa dieksekusi dengan bukti dan label belum pasti. Pengecualian: produksi tokohnya animasi-yona dan skill gaya video lain, gerbang kesesuaian hasil video_reference_match, reverse engineering aplikasi rea."
+category: "Video"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "yt-package"
+title: "yt-package (Kelola Channel YouTube)"
+description: "Dipakai saat pengguna meminta judul dan thumbnail YouTube dinilai sebagai satu pasangan, packaging video sebelum unggah. Pengecualian: SEO yt-seo, hook naskah yt-script."
+category: "Video"
+include_in_prompt: false

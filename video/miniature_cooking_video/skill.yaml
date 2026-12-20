@@ -1,0 +1,5 @@
+name: "miniature_cooking_video"
+title: "Miniature Cooking Video"
+description: "Dipakai saat pengguna meminta video masak miniatur, dapur kecil dan makanan mungil gaya miniature cooking vertikal. Pengecualian: resep dan masakan nyata food_ordering, tokoh cerita animasi-yona, format vertikal reel-core."
+category: "Video"
+include_in_prompt: false
