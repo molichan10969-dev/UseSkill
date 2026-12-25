@@ -1,0 +1,5 @@
+name: "video-production-handoff"
+title: "Video Production Handoff — QA, Catatan Produksi & Serah Terima Dalihun"
+description: "Dipakai OTOMATIS di setiap produksi video Dalihun bersama anti-slop-video: satu catatan produksi, bekukan keputusan terbaru Dira sebelum produksi/upload, buktikan gaya referensi dan gerak nyata dulu, kabar tahap dan angka menit sebelum ditanya, buktikan klaim QA pada file final yang dikirim (frame berkala ukuran penuh, tangan/kaki/mulut, tabrakan antar tokoh, subtitle cocok audio baris demi baris, daftar SFX, transkrip anti-pengulangan, tiap rasio platform), nilai video kiriman sebelum rekomendasikan upload, serah terima satu pandangan, gerbang upload/penjadwalan per platform. Jangan sebut final/rapi bila pemeriksaan wajib belum jalan atau cacat masih terlihat."
+category: "Video"
+include_in_prompt: true

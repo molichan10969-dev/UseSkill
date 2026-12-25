@@ -1,0 +1,5 @@
+name: "anti-slop-video"
+title: "Anti-Slop Video — QA Gerbang Kualitas Terakhir Dalihun"
+description: "QA video wajib OTOMATIS sebelum video Dalihun apa pun dikirim atau disebut final/siap upload: gagal satu = belum final. Tolak gambar bertabrakan, tokoh terpotong/tertutup/melayang/menembus, subtitle menimpa tokoh atau terputus, kamera patah-patah, gerakan tidak smooth, frame tidak jelas fokusnya, latar bersih-tapi-kosong. Cara QA: lembar frame tiap 3 detik + tonton potongan bergerak, tandai detik gagal, perbaiki dan QA ulang sebelum kirim, jangan kirim daftar kekurangan. Hasil akhir 60 fps standar Dira. Pasangan wajib video-production-handoff; hook/pacing yt-retention, diagnosis views analisis-content-creator."
+category: "Video"
+include_in_prompt: true
